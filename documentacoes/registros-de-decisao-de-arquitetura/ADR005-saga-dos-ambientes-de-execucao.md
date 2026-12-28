@@ -11,10 +11,12 @@ A lista dos livros do repositório central passou a ter três níveis (coleção
 
 *A História do .NET* passa à saga **Histórias dos Ambientes de Execução**, da coleção "O sistema e as linguagens". *A História do C#* continua em **Histórias das Linguagens de Programação**, na mesma coleção.
 
-O número do volume continua como "[a verificar]": a lista do central traz um número provisório, que não é usado no livro.
+O número do volume continua como "[a verificar]": a lista do central traz um número provisório, que não é usado no livro. A capa sai sem número até ele ser definido (tarefa #327).
+
+A capa segue o desenho do repositório central, comum a todos os volumes: a coleção numa faixa colorida no alto, o título, a arte do livro, a saga e o autor. Em 28/12/2026 o autor viu três combinações de cores novas (verde-petróleo, âmbar e azul) e preferiu manter as do ADR003, índigo e lilás, iguais às do livro do C#. A arte também continua a do ADR003 (tarefa #343).
 
 ## Consequências
 
-- Muda o nome da saga no texto, nos metadados, no documento de publicação e no GitHub, e a descrição do repositório passa a trazer também a coleção. O ADR004 tirou a coleção "Biblioteca de Computação" da capa, dos metadados e do repositório. Agora o repositório (descrição, README e `CLAUDE.md`) passa a trazer outra coleção, "O sistema e as linguagens", no nível acima da saga; a coleção não entra na capa nem nos metadados por este registro. O restante do ADR004 continua valendo.
-- A capa e a página da coleção no livro dependem de uma decisão do repositório central sobre como a coleção e a saga aparecem; até lá, a capa traz o nome antigo, e o livro não pode ser publicado com ela.
+- Muda o nome da saga no texto, nos metadados, no documento de publicação e no GitHub, e a descrição do repositório passa a trazer também a coleção. O ADR004 tirou a coleção "Biblioteca de Computação" da capa, dos metadados e do repositório. Agora o repositório (descrição, README e `CLAUDE.md`) passa a trazer outra coleção, "O sistema e as linguagens", no nível acima da saga; ela entra também na capa (tarefa #343) e no miolo, pela página da coleção (tarefa #351), e na KDP a série continua sendo a saga. Muda também o número do volume na capa, que o ADR004 deixava como "[a verificar]" e agora não aparece. O restante do ADR004 continua valendo.
+- O `modelo.svg` passa a ser cópia do `modelo-da-capa.svg` do repositório central, e a linha "Ciência da Computação" sai da capa.
 - O repositório e o GitHub Project passam a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`. A saga vai abreviada (`saga-historias-ambientes`) porque o nome por extenso passa dos 100 caracteres que o GitHub aceita.

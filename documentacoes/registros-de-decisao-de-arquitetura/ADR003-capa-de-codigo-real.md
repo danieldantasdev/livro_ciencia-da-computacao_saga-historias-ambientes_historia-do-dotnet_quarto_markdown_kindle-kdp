@@ -3,7 +3,8 @@
 - **Situação:** Aceito
 - **Data:** 2026-12-20
 - **Tarefa:** #245
-- **Alterado pelo [ADR004](ADR004-tres-sagas.md):** o número do volume passa para a linha do autor, e a linha do topo traz só a categoria, sem a coleção.
+- **Alterado pelo [ADR004](ADR004-tres-sagas.md):** o número do volume passa para a linha do autor, e a linha do alto traz só a categoria, sem a coleção.
+- **Alterado pelo [ADR005](ADR005-saga-dos-ambientes-de-execucao.md):** a linha do alto dá lugar à faixa da coleção, e o número do volume sai da capa até ser definido. A arte e as cores continuam as daqui, e o `_quarto.yml` passa a prolongar a faixa até a borda da página no PDF. O `modelo.svg` passa a ser cópia do `modelo-da-capa.svg` do repositório central: muda-se lá e copia-se de novo, e a conferência é contra ele, não contra o outro livro; as fontes continuam como descrito. A versão clara das alternativas é anterior à faixa, e adotá-la pede levar as cores dela ao `dados.env`.
 
 ## Contexto
 

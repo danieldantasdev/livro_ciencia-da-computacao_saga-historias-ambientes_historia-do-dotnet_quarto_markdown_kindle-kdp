@@ -4,7 +4,7 @@
 - **Tipo:** contêineres
 - **Assunto:** testes
 - **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/scripts/`, `codigos-fontes/templates/referencia-inteira.lua`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
-- **Última conferência:** 2026-12-25
+- **Última conferência:** 2026-12-28
 
 ```mermaid
 flowchart TD

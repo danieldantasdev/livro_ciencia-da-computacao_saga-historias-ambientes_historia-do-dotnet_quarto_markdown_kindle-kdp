@@ -1,12 +1,12 @@
 # Capa e identidade visual dos livros
 
-A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em JPEG de 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026). As decisões estão no [ADR003](../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real.md), que substitui o ADR001 no que toca à capa.
+A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em JPEG de 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026). As decisões estão no [ADR003](../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real.md), que substitui o ADR001 no que toca à capa, e no [ADR005](../../documentacoes/registros-de-decisao-de-arquitetura/ADR005-saga-dos-ambientes-de-execucao.md), que põe a coleção no alto. O desenho é o do repositório central, comum a todos os livros.
 
 ## Pastas
 
-- `modelo.svg`: a estrutura fixa da capa (título no alto, bloco de código, faixa da saga e autor), com marcas `@@...@@` no lugar do que muda por volume
+- `modelo.svg`: a estrutura fixa da capa (faixa da coleção no alto, título, bloco de código, faixa da saga e autor), com marcas `@@...@@` no lugar do que muda por volume; é cópia do `modelo-da-capa.svg` do repositório central, e a igualdade se confere à mão, porque a regra 9 só confere o `gerar-capa.sh`
 - `fontes/`: Source Serif 4, Inter e JetBrains Mono, com as licenças OFL 1.1
-- `alternativas/`: as capas deste livro que foram propostas e não entraram (a em uso, a `a3-codigo-real-roxa`, é a mesma que o modelo gera), para uma troca futura (veja o [README dela](alternativas/README.md))
+- `alternativas/`: as capas deste livro que foram propostas e não entraram (a em uso vem da `a3-codigo-real-roxa`, de que o modelo hoje difere na faixa da coleção, na saga e na falta do número do volume), para uma troca futura (veja o [README dela](alternativas/README.md))
 - `volume-a-verificar/`: `dados.env` (textos e cores), `codigo.svg` (o bloco de código da capa, com os números de linha, o destaque e o `dotnet run`) e `capa.jpg` (o resultado)
 
 ## Gerar a capa
@@ -18,7 +18,9 @@ sh gerar-capa.sh volume-a-verificar
 
 Para refazer a prévia de uma alternativa: `sh gerar-capa.sh alternativas/b-desenho-tecnico`.
 
-O script é a cópia do `gerar-capa.sh` do repositório central (ADR013) e não se edita aqui. Ele embute as três fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel. O PDF, ao contrário, abre com a capa em página inteira: o caminho `capa/volume-a-verificar/capa.jpg` está escrito no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda esse caminho junto.
+O script é a cópia do `gerar-capa.sh` do repositório central (ADR013) e não se edita aqui. Ele embute as três fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel. O PDF, ao contrário, abre com a capa em página inteira: o caminho `capa/volume-a-verificar/capa.jpg` está escrito no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda esse caminho junto. Como o A5 é mais largo que a capa, o mesmo bloco desenha atrás dela um retângulo `#B794F6` com a altura da faixa da coleção (190 de 2560 px), para a faixa ir até a borda da página: se o fundo, o destaque ou a altura da faixa mudar, o bloco muda junto.
+
+O número do volume fica fora da capa até ser definido (tarefa #327): o `VOLUME` do `dados.env` leva só um espaço, porque o script recusa valor vazio. Depois, o número aparece à direita do nome do autor.
 
 ## Novo volume
 
@@ -32,11 +34,13 @@ O layout do `modelo.svg` é fixo: o título tem duas linhas (`TITULO_1` e `TITUL
 | --- | --- |
 | Fundo (`FUNDO`) | #1A0F3D |
 | Texto (`TINTA`) | #F4EFFF |
-| Destaque, a cor do volume (`DESTAQUE`) | #B794F6 |
+| Destaque, a cor do volume (`DESTAQUE`), também o fundo da faixa da coleção | #B794F6 |
 | Filetes (`FILETE`, menos o da faixa da saga, que usa `DESTAQUE`) e comentário do código (`COMENTARIO`) | #9C8FC4 |
 | Números de linha (`NUMERO`) | #6F5FA3 |
 | Realce da linha de código (`REALCE`, opacidade do destaque) | 0,16 |
 | Roxo do miolo | #5B3BB0 |
+
+O texto da faixa da coleção usa a cor do fundo, com contraste de 7,3 para 1. As cores são próprias de cada livro; o Daniel manteve estas, iguais às do livro do C#, em 28/12/2026 (tarefa #343).
 
 ## EPUB com a capa dentro
 

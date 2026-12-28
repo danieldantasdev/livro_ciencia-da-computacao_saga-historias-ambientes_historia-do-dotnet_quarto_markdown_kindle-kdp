@@ -9,6 +9,7 @@ Diagrama de dados
 Diagrama de estados
 Diagrama de processo
 Diagrama de sequência
+Faixa da coleção
 Faixa da saga
 Figura
 Linha do tempo
