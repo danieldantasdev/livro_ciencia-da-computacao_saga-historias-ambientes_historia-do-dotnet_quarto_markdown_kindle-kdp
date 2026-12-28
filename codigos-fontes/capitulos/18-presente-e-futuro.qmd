@@ -28,7 +28,7 @@ Na leitura da política (atualizada em 08/12/2026), as duas versões com suporte
 
 **O que o .NET 11 traz.** Segundo o anúncio, os destaques são [@dotnet-11-2026]:
 
-- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 94, *A História do C#*);
+- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema de *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*);
 - no SDK (*software development kit*, kit de desenvolvimento de software), o executor da `dotnet` CLI (*command-line interface*, interface de linha de comando) em Native AOT (*ahead-of-time*, antecipada), ligado por padrão, e um servidor do MSBuild "quente";
 - o *runtime async*, ainda em prévia;
 - no ASP.NET Core, validação assíncrona e OpenAPI 3.2 por padrão; componentes de inteligência artificial (IA) para o Blazor, ainda experimentais;
