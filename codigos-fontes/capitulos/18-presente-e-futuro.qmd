@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Resumir o estado da plataforma em dezembro de 2026 com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
-- Fechar o volume 28 da saga e apontar leituras e fontes para continuar
+- Fechar este volume da saga *Histórias dos Ambientes de Execução* e apontar leituras e fontes para continuar
 
 ## Conteúdo
 
