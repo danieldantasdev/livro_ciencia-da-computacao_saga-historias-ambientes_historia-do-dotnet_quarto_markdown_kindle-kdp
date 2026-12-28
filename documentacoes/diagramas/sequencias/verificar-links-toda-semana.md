@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** referências
 - **Descreve:** `.github/workflows/verificar-links.yml`, `codigos-fontes/referencias.bib`
-- **Última conferência:** 2026-12-25
+- **Última conferência:** 2026-12-28
 
 ```mermaid
 sequenceDiagram

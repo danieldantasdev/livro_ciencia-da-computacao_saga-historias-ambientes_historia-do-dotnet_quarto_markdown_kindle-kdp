@@ -127,7 +127,7 @@ A política de ciclo de vida acrescenta que, para o .NET Framework 3.5 SP1, a pa
 
 No Windows 11 26H1 (compilação 28000) e posteriores, a 3.5 deixou de ser componente do Windows e é instalada à parte, com suporte até 09/01/2029 [@msl-dotnet-35-windows-11].
 
-Mais: o .NET Framework é mantido independentemente das atualizações do Windows com correções de segurança em geral trimestrais, e a série 4.x continuará a ser incluída no Windows, sem planos de remoção [@msl-versoes-dependencias].
+Mais: o .NET Framework é mantido independentemente das atualizações do Windows com correções de segurança em geral trimestrais, e continuará a ser incluído no Windows, sem planos de remoção [@msl-versoes-dependencias].
 
 Dessas passagens sai a leitura que o livro propõe, assinalada como interpretação: o .NET Framework era um componente do Windows, instalado e atualizado com ele ou ao lado dele, e por isso a evolução da plataforma e a do sistema operacional estavam entrelaçadas. É esse entrelaçamento que a abertura do código e o .NET Core desfazem, mais adiante. A documentação consultada descreve o estado, mas não o motivo da decisão, e o livro não o atribui.
 
@@ -174,7 +174,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 - A convivência de versões mudou: lado a lado (1.x), camadas sobre o CLR 2.0 (2.0 a 3.5) e atualizações no lugar sobre o CLR 4 (4.x).
 - O GAC compartilha assemblies de nome forte entre aplicações, mas a recomendação oficial é preferir dependências privadas.
 - O framework era um componente atrelado ao Windows, atualizado de forma independente apenas em parte.
-- Em dezembro de 2026, a documentação recomenda o .NET para novos projetos e mantém o .NET Framework 4.x incluído no Windows.
+- Em dezembro de 2026, a documentação recomenda o .NET para novos projetos e diz que o .NET Framework continuará incluído no Windows.
 
 ## Exercícios
 
