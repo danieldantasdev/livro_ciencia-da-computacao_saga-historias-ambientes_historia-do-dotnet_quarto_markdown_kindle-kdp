@@ -238,7 +238,7 @@ Arquivo: `codigos-fontes/capitulos/10-virada-aberta.qmd`. Escrita de 2027-03-22 
 
 - Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core
 - Explicar o papel da .NET Foundation e do licenciamento aberto
-- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 94, *A História do C#*)
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema de *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*)
 
 **Tópicos**
 
