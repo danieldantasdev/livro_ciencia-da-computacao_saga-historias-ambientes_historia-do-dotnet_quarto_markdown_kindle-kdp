@@ -22,7 +22,7 @@ O Silverlight nasceu como a versão para navegadores da tecnologia de interface 
 
 As datas de lançamento das duas primeiras versões foram publicadas num texto do arquivo de blogs da Microsoft e aparecem na @fig-silverlight-windows-phone-e-uwp, mais adiante neste capítulo [@silverlight-versoes].
 
-Esse texto é de março de 2009, anterior às versões 3 a 5; o livro não data essas versões.
+Esse texto é de março de 2009 e não traz as versões 3 a 5; o livro não data essas versões.
 
 Uma postagem de blog da Microsoft sobre o roteiro de suporte diz que a empresa daria suporte ao Silverlight 5 até 12 de outubro de 2021 e que continuava a lançar atualizações de segurança e de compatibilidade para ele [@msl-silverlight-roteiro]. É a única versão que a postagem menciona.
 
