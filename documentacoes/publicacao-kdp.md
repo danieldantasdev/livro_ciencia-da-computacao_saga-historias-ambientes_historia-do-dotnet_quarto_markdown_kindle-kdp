@@ -19,18 +19,18 @@ Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #2
 | --- | --- |
 | Título | A História do .NET |
 | Subtítulo | da Origem ao Presente |
-| Série e volume | Histórias das Plataformas e Frameworks, volume [a verificar] (detalhes na seção "Série") |
+| Série e volume | Histórias dos Ambientes de Execução, volume [a verificar] (detalhes na seção "Série") |
 | Autor | Daniel Dantas |
 | Idioma | Português (Brasil) |
 | Edição | 1ª edição |
-| Capa | `codigos-fontes/capa/volume-a-verificar/capa.jpg` |
+| Capa | `codigos-fontes/capa/volume-a-verificar/capa.jpg`. **A capa ainda traz a saga antiga:** não enviar antes de refazê-la; o modelo novo depende da tarefa 336 do repositório central |
 | Arquivo | EPUB gerado por `quarto render --to epub` |
 
 Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 39 caracteres. O título do `_quarto.yml` ("A História do .NET: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
 
 ## Descrição da página
 
-Texto a colar no painel, revisado em 23/12/2026 (2711 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
+Texto a colar no painel, revisado em 27/12/2026 (2708 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
 
 > Quem programa em .NET usa, todo dia, decisões que alguém tomou há mais de vinte anos: o código que vira uma linguagem intermediária, o coletor de lixo que libera a memória, a biblioteca de classes que já vem pronta. Raramente se pergunta por que o .NET é assim. Este livro faz essa pergunta e responde a ela com fontes, do mundo que existia antes da plataforma até o presente.
 >
@@ -58,7 +58,7 @@ Texto a colar no painel, revisado em 23/12/2026 (2711 caracteres; o painel mostr
 >
 > Para quem programa em .NET e quer saber por que a plataforma é como é, e para quem estuda ou ensina computação e procura uma narrativa com fontes. O livro conta a história da plataforma; não ensina a programar.
 >
-> Este livro faz parte da saga Histórias das Plataformas e Frameworks, volume [a verificar]. A linguagem C# é o tema do volume [a verificar], A História do C#.
+> Este livro faz parte da saga Histórias dos Ambientes de Execução, volume [a verificar]. A linguagem C# é o tema do volume [a verificar], A História do C#.
 
 Envelhece com o tempo: a contagem de 28 figuras (confere com `codigos-fontes/figuras/`, 28 SVG em 16 capítulos), que também aparece nos metadados e na seção "Direitos, citações e imagens". Nesse caso, atualizar o texto no painel e aqui.
 
@@ -69,15 +69,15 @@ Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
 | Campo | Valor |
 | --- | --- |
 | Idioma | Português (Brasil) |
-| Nome da série | Histórias das Plataformas e Frameworks |
+| Nome da série | Histórias dos Ambientes de Execução |
 | Ordem de leitura | Ordenada (mostra o número junto ao título, como o da capa) |
 | Imagem da série | Automática, a partir das capas |
 | Relação do livro com a série | Conteúdo principal |
 | Número do livro | [a verificar] |
 
-Descrição da série (1550 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+Descrição da série (1587 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325), com o primeiro parágrafo reescrito em 27/12/2026 para a saga nova, também aprovado pelo Daniel (tarefa #340).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
 
-> Histórias das Plataformas e Frameworks é uma saga que conta de onde vêm as plataformas e os frameworks de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
+> Histórias dos Ambientes de Execução é uma saga que conta de onde vêm os ambientes de execução, as camadas de software que executam os programas e os ligam ao sistema operacional. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >
 > O que a saga faz de diferente
 >
@@ -142,7 +142,7 @@ Daniel Dantas é arquiteto, analista e desenvolvedor de sistemas, com foco no ba
 
 É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ. No Instituto Militar de Engenharia (IME), ingressou no mestrado em Sistemas e Computação, na linha de Engenharia de Software. Tem especializações em Inteligência Artificial Aplicada, em Arquitetura de Software e Soluções, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
 
-Escreve artigos técnicos no Medium e é o autor da saga *Histórias das Plataformas e Frameworks*, que conta de onde vêm as plataformas e os frameworks de que dependemos todos os dias. Este livro faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
+Escreve artigos técnicos no Medium e é autor de sagas sobre a história da computação, das linguagens e das plataformas de que dependemos todos os dias. Este livro faz parte da saga *Histórias dos Ambientes de Execução*, volume [a verificar].
 
 **Por que escrevi este livro**
 
@@ -150,7 +150,7 @@ Escrevi este livro porque amo o .NET e todo o universo que vem do C, do C++ e do
 
 Usando o .NET todos os dias, percebi que a maioria das pessoas que programa nele sabe usar a plataforma, mas raramente sabe por que ela é como é: por que existe um ambiente de execução, por que há tantas versões e nomes, por que o código se abriu em 2014. Quis entender isso e contar essa história com fontes, citando as fontes, para que o leitor saiba o que está documentado, o que é lacuna e o que é interpretação.
 
-Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos técnicos, ingressei em um mestrado na linha de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
+Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos técnicos, ingressei em um mestrado na linha de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele faz parte da saga *Histórias dos Ambientes de Execução*, volume [a verificar].
 
 **Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Antes de publicar, pôr o link de *A História do C#*.
 
@@ -164,7 +164,7 @@ Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o
 | --- | --- |
 | Conversão da KDP | Converteu o EPUB sem erro (informado pelo Daniel em 19/12/2026) |
 | Tamanho depois da conversão | Informado como adequado pelo Daniel, sem o valor anotado; o de 17/12/2026 era 3,22 MB |
-| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) ainda não foi reenviada: reenviar o `capa.jpg` novo ao rascunho e conferir a miniatura antes da #188 |
+| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) ainda não foi reenviada: reenviar o `capa.jpg` novo ao rascunho e conferir a miniatura antes da #188, só depois de refeita com a saga nova |
 | Metadados, descrição, palavras-chave, categorias, preço, KDP Select, DRM e declaração de IA | Conferidos contra este documento, sem diferença |
 | Envio para revisão | Não enviado; o livro segue como rascunho |
 
@@ -200,7 +200,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Criar a série (seção "Série"), se ainda não existir, e trocar para ela o rascunho que ainda está na série antiga. Detalhes: título, subtítulo, série e volume (conteúdo principal, número [a verificar]), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
 2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem.
-3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-a-verificar/capa.jpg` à parte, na etapa de capa; sem ISBN.
+3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-a-verificar/capa.jpg` à parte, na etapa de capa (**não enviar enquanto ela trouxer a saga antiga**); sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
 6. Salvar como rascunho e **não enviar** para revisão: a v1.3.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação, quando vier (tarefa #188), é imediata depois da revisão da KDP.
@@ -232,7 +232,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
 | Livro do C# | **Decidido (22/12/2026):** *A História do C#* sai primeiro, e os textos o citam sem dizer se já foi publicado. Desde 23/12/2026 ele é de outra saga e é citado pelo título (tarefa #325) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
-| Série | **Decidido (23/12/2026, tarefa #325, ADR004):** "Histórias das Plataformas e Frameworks", ordenada, este livro como conteúdo principal, número [a verificar]; substitui a decisão de 17/12/2026 ("Histórias da Computação", número 2). **O rascunho de 18/12/2026 no painel ainda está na série antiga:** trocar a série antes de enviar |
+| Série | **Decidido (27/12/2026, tarefa #340, ADR005):** "Histórias dos Ambientes de Execução", ordenada, este livro como conteúdo principal, número [a verificar]; substitui a decisão de 23/12/2026 (ADR004). **O rascunho de 18/12/2026 no painel ainda está numa série antiga:** trocar a série antes de enviar |
 | Texto da página do autor | **Decidido (23/12/2026):** texto abaixo, aprovado pelo Daniel (tarefa #321; substitui a decisão de 16/12/2026) |
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.4.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |

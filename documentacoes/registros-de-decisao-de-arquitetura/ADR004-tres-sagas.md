@@ -1,6 +1,6 @@
 # ADR004: três sagas
 
-- **Situação:** Aceito
+- **Situação:** Aceito; a saga deste livro e o item da coleção no repositório foram atualizados pelo [ADR005](ADR005-saga-dos-ambientes-de-execucao.md)
 - **Data:** 2026-12-23
 
 ## Contexto

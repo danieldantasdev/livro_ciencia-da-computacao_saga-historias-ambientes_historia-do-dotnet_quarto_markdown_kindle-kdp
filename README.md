@@ -1,13 +1,14 @@
 # A História do .NET: da Origem ao Presente
 
-Livro da saga Histórias das Plataformas e Frameworks (volume [a verificar]): a história completa e detalhada da plataforma .NET, da origem às versões atuais, com as decisões de design, o ecossistema, as pessoas e o contexto de mercado.
+Livro da saga Histórias dos Ambientes de Execução (volume [a verificar]): a história completa e detalhada da plataforma .NET, da origem às versões atuais, com as decisões de design, o ecossistema, as pessoas e o contexto de mercado.
 
 ## Lugar na série
 
 | Nível | Nome |
 | --- | --- |
 | Categoria | Ciência da Computação |
-| Saga | Histórias das Plataformas e Frameworks |
+| Coleção | O sistema e as linguagens |
+| Saga | Histórias dos Ambientes de Execução |
 | Volume | [a verificar] |
 
 Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-book Kindle (Amazon KDP). A série tem identidade própria e não reproduz a marca nem a identidade visual de nenhuma editora.
