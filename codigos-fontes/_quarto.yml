@@ -8,7 +8,7 @@ lang: pt-BR
 serie:
   categoria: "Ciência da Computação"
   saga: "Histórias dos Ambientes de Execução"
-  volume: "[a verificar]"
+  volume: "28"
 
 book:
   title: "A História do .NET: da Origem ao Presente"
@@ -108,7 +108,7 @@ format:
             \begin{tikzpicture}[remember picture,overlay]
             \definecolor{faixacolecao}{HTML}{B794F6}%
             \fill[faixacolecao] (current page.north west) rectangle ([yshift=-0.07422\paperheight]current page.north east);
-            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-a-verificar/capa.jpg}};
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-28/capa.jpg}};
             \end{tikzpicture}%
             \clearpage
             \nopagecolor
