@@ -104,7 +104,7 @@ Este livro tentou não repetir o que está nas fontes, e sim organizá-las. Para
 - **Estado após dezembro de 2026:** a política de suporte (`dotnet.microsoft.com`), o índice de versões e o roteiro no repositório `dotnet/core` [@ms-politica-dotnet; @dotnet-core-indice-versoes; @dotnet-roadmap], e as postagens de lançamento do Blog do .NET [@dotnet-11-2026].
 - **Documentação:** o Microsoft Learn, com as páginas de novidades de cada versão [@msl-novidades-dotnet-11-runtime].
 - **Governança e comunidade:** as páginas da .NET Foundation e o repositório `dotnet/runtime`, com o guia de contribuição (capítulo [-@sec-pessoas-e-cultura]).
-- **A linguagem:** o C#, o compilador e o processo de design da linguagem ficaram fora deste livro e são assunto do volume 94, *A História do C#*.
+- **A linguagem:** o C#, o compilador e o processo de design da linguagem ficaram fora deste livro e são assunto de *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*.
 - **Consulta rápida:** os apêndices deste livro (linha do tempo, recursos por versão, glossário e fontes).
 
 ## Exemplos
