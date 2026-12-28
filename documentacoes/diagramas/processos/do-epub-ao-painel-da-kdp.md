@@ -3,7 +3,7 @@
 - **Pergunta que responde:** que passos levam o EPUB do repositório até o livro à venda na Amazon KDP, e quais são do Daniel?
 - **Tipo:** processo
 - **Assunto:** publicação
-- **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/volume-a-verificar/capa.jpg`
+- **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/volume-28/capa.jpg`
 - **Última conferência:** 2026-12-28
 
 ```mermaid

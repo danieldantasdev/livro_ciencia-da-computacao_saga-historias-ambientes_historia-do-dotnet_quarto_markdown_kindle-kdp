@@ -33,7 +33,7 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 **Objetivos de aprendizagem**
 
 - Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
-- Situar o .NET na saga Histórias dos Ambientes de Execução e entender a divisão de assuntos com o volume [a verificar], *A História do C#*
+- Situar o .NET na saga *Histórias dos Ambientes de Execução* e entender a divisão de assuntos com *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 **Tópicos**
@@ -238,7 +238,7 @@ Arquivo: `codigos-fontes/capitulos/10-virada-aberta.qmd`. Escrita de 2027-03-22 
 
 - Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core
 - Explicar o papel da .NET Foundation e do licenciamento aberto
-- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume [a verificar], *A História do C#*)
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 94, *A História do C#*)
 
 **Tópicos**
 
@@ -411,7 +411,7 @@ Arquivo: `codigos-fontes/capitulos/18-presente-e-futuro.qmd`. Escrita de 2027-06
 
 - Resumir o estado da plataforma em dezembro de 2026 com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
-- Fechar o volume [a verificar] da saga e apontar leituras e fontes para continuar
+- Fechar este volume da saga *Histórias dos Ambientes de Execução* e apontar leituras e fontes para continuar
 
 **Tópicos**
 
