@@ -1,6 +1,6 @@
 # livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp
 
-Ciência da Computação › Coleção O Sistema e as Linguagens › Saga Histórias dos Ambientes de Execução, vol. [a verificar]: A História do .NET: da Origem ao Presente (Quarto, Kindle KDP, pt-BR)
+Ciência da Computação › Coleção O sistema e as linguagens › Saga Histórias dos Ambientes de Execução, vol. [a verificar]: A História do .NET: da Origem ao Presente (Quarto, Kindle KDP, pt-BR)
 
 GitHub Project: 21 (Project próprio deste repositório; os comandos do plugin o encontram sozinhos pelo vínculo com o repositório)
 

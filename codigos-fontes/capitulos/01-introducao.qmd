@@ -120,6 +120,8 @@ A terceira: o .NET Framework continua existindo. A página de ciclo de vida list
 
 ### O .NET e o C#: a divisão entre os dois livros
 
+Este livro é o volume [a verificar] da saga *Histórias dos Ambientes de Execução*. No .NET, o ambiente de execução é o CLR; o livro conta também o que cresceu em volta dele: as bibliotecas, as ferramentas e o ecossistema.
+
 O volume [a verificar], *A História do C#*, é dedicado à linguagem C#. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema.
 
 A fronteira é nítida na teoria e porosa na prática. A documentação oficial lembra que o C# é a linguagem principal do .NET, que boa parte do .NET é escrita em C# e que a linguagem e o runtime se encaixam [@msl-introducao-dotnet]. Por exemplo, o comando `foreach` da linguagem funciona sobre coleções fornecidas pelas bibliotecas, e o comando `using` apoia-se em um recurso do runtime e das bibliotecas. Por isso, em alguns momentos, este volume resume o que caberia àquele livro e indica a remissão. A regra que seguimos é: se a pergunta é "o que a linguagem permite escrever?", ela fica para o volume [a verificar], *A História do C#*; se é "onde e como o programa roda, e quem o mantém?", ela pertence a este.

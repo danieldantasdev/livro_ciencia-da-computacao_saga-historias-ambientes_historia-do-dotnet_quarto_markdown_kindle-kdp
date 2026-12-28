@@ -15,6 +15,6 @@ O número do volume continua como "[a verificar]": a lista do central traz um n�
 
 ## Consequências
 
-- Muda o nome da saga no texto, nos metadados, no documento de publicação e no GitHub, e a descrição do repositório passa a trazer também a coleção. O restante do ADR004 continua valendo.
+- Muda o nome da saga no texto, nos metadados, no documento de publicação e no GitHub, e a descrição do repositório passa a trazer também a coleção. A coleção, que o ADR004 tirou da capa, dos metadados e do repositório, volta aqui ao repositório (descrição, README e `CLAUDE.md`), no nível acima da saga. O restante do ADR004 continua valendo.
 - A capa e a página da coleção no livro dependem de uma decisão do repositório central sobre como a coleção e a saga aparecem; até lá, a capa traz o nome antigo, e o livro não pode ser publicado com ela.
 - O repositório e o GitHub Project passam a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`. A saga vai abreviada (`saga-historias-ambientes`) porque o nome por extenso passa dos 100 caracteres que o GitHub aceita.

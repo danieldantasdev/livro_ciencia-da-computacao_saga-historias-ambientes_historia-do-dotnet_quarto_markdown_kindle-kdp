@@ -7,7 +7,7 @@ Livro da saga Histórias dos Ambientes de Execução (volume [a verificar]): a h
 | Nível | Nome |
 | --- | --- |
 | Categoria | Ciência da Computação |
-| Coleção | O Sistema e as Linguagens |
+| Coleção | O sistema e as linguagens |
 | Saga | Histórias dos Ambientes de Execução |
 | Volume | [a verificar] |
 
