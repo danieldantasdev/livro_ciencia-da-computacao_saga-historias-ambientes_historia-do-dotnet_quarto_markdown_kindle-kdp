@@ -25,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - O livro passa da saga "Histórias das Plataformas e Frameworks" para a saga "Histórias dos Ambientes de Execução", da lista nova do repositório central (ADR005): texto, metadados e documento de publicação. A capa ainda traz o nome antigo (tarefa #340).
+- Repositório: o nome passa a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`, com redirecionamento do endereço antigo pelo GitHub, e a descrição passa a trazer a coleção "O Sistema e as Linguagens" (tarefa #340, ADR005).
 - As outras sete conferências de texto também passam a vir do repositório central, sem cópia no livro; a de citações só acusa a palavra repetida numa lista de referências quando ela está no plural (tarefa #338).
 - As conferências de termos, de apêndices e de referências e o `gerar-figura.sh` passam a vir do repositório central, sem cópia no livro; a de termos passa a achar o termo escrito entre aspas no glossário, que agora diz entre parênteses em que sentido se evitam "tema", "apelido", "montagem" e "licença de patentes" (tarefa #330).
 - `PADROES.md`: duas regras tiradas da leitura do livro inteiro: ao mudar o que um capítulo ou verbete afirma, reler as remissões e os lugares que repetem a afirmação; e a célula de tabela ou o item de resumo que encurta uma frase não pode dizer mais que o corpo (tarefa #334).
