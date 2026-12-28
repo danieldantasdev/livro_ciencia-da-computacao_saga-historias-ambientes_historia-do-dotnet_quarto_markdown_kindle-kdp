@@ -75,7 +75,7 @@ Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
 | Relação do livro com a série | Conteúdo principal |
 | Número do livro | [a verificar] |
 
-Descrição da série (1587 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325), com o primeiro parágrafo reescrito em 27/12/2026 para a saga nova (tarefa #340).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+Descrição da série (1587 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325), com o primeiro parágrafo reescrito em 27/12/2026 para a saga nova, também aprovado pelo Daniel (tarefa #340).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
 
 > Histórias dos Ambientes de Execução é uma saga que conta de onde vêm os ambientes de execução, as camadas de software que executam os programas e os ligam ao sistema operacional. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >
@@ -164,7 +164,7 @@ Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o
 | --- | --- |
 | Conversão da KDP | Converteu o EPUB sem erro (informado pelo Daniel em 19/12/2026) |
 | Tamanho depois da conversão | Informado como adequado pelo Daniel, sem o valor anotado; o de 17/12/2026 era 3,22 MB |
-| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) ainda não foi reenviada: reenviar o `capa.jpg` novo ao rascunho e conferir a miniatura antes da #188 |
+| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) ainda não foi reenviada: reenviar o `capa.jpg` novo ao rascunho e conferir a miniatura antes da #188, só depois de refeita com a saga nova |
 | Metadados, descrição, palavras-chave, categorias, preço, KDP Select, DRM e declaração de IA | Conferidos contra este documento, sem diferença |
 | Envio para revisão | Não enviado; o livro segue como rascunho |
 
@@ -200,7 +200,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Criar a série (seção "Série"), se ainda não existir, e trocar para ela o rascunho que ainda está na série antiga. Detalhes: título, subtítulo, série e volume (conteúdo principal, número [a verificar]), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
 2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem.
-3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-a-verificar/capa.jpg` à parte, na etapa de capa; sem ISBN.
+3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-a-verificar/capa.jpg` à parte, na etapa de capa (**não enviar enquanto ela trouxer a saga antiga**); sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
 6. Salvar como rascunho e **não enviar** para revisão: a v1.3.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação, quando vier (tarefa #188), é imediata depois da revisão da KDP.
@@ -232,7 +232,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
 | Livro do C# | **Decidido (22/12/2026):** *A História do C#* sai primeiro, e os textos o citam sem dizer se já foi publicado. Desde 23/12/2026 ele é de outra saga e é citado pelo título (tarefa #325) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
-| Série | **Decidido (27/12/2026, tarefa #340, ADR005):** "Histórias dos Ambientes de Execução", ordenada, este livro como conteúdo principal, número [a verificar]; substitui a decisão de 23/12/2026 ("Histórias das Plataformas e Frameworks", ADR004). **O rascunho de 18/12/2026 no painel ainda está numa série antiga:** trocar a série antes de enviar |
+| Série | **Decidido (27/12/2026, tarefa #340, ADR005):** "Histórias dos Ambientes de Execução", ordenada, este livro como conteúdo principal, número [a verificar]; substitui a decisão de 23/12/2026 (ADR004). **O rascunho de 18/12/2026 no painel ainda está numa série antiga:** trocar a série antes de enviar |
 | Texto da página do autor | **Decidido (23/12/2026):** texto abaixo, aprovado pelo Daniel (tarefa #321; substitui a decisão de 16/12/2026) |
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.4.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
