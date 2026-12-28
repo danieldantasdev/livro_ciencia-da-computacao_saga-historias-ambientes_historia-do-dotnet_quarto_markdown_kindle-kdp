@@ -15,5 +15,5 @@ Um ADR registra uma decisão que vale por muito tempo: por que foi tomada, que o
 | [ADR001](ADR001-identidade-visual-da-saga.md) | Identidade visual da saga Histórias da Computação | Substituído por ADR003 |
 | [ADR002](ADR002-estilo-dos-diagramas-da-saga.md) | Estilo dos diagramas da saga Histórias da Computação | Proposto |
 | [ADR003](ADR003-capa-de-codigo-real.md) | Capa de código real | Aceito |
-| [ADR004](ADR004-tres-sagas.md) | Três sagas | Aceito |
+| [ADR004](ADR004-tres-sagas.md) | Três sagas | Aceito, atualizado pelo ADR005 |
 | [ADR005](ADR005-saga-dos-ambientes-de-execucao.md) | O .NET passa à saga dos ambientes de execução | Aceito |

@@ -120,7 +120,7 @@ A terceira: o .NET Framework continua existindo. A página de ciclo de vida list
 
 ### O .NET e o C#: a divisão entre os dois livros
 
-Este livro é o volume [a verificar] da saga *Histórias dos Ambientes de Execução*. No .NET, o ambiente de execução é o CLR; o livro conta também o que cresceu em volta dele: as bibliotecas, as ferramentas e o ecossistema.
+Este livro é o volume [a verificar] da saga *Histórias dos Ambientes de Execução*. Ele conta o ambiente de execução do .NET e o que cresceu em volta dele: as bibliotecas, as ferramentas e o ecossistema.
 
 O volume [a verificar], *A História do C#*, é dedicado à linguagem C#. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema.
 

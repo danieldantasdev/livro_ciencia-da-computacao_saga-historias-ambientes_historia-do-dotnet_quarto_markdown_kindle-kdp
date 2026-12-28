@@ -23,7 +23,7 @@ Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #2
 | Autor | Daniel Dantas |
 | Idioma | Português (Brasil) |
 | Edição | 1ª edição |
-| Capa | `codigos-fontes/capa/volume-a-verificar/capa.jpg`. **A capa ainda traz a saga antiga:** não enviar antes de refazê-la (tarefa 336 do repositório central) |
+| Capa | `codigos-fontes/capa/volume-a-verificar/capa.jpg`. **A capa ainda traz a saga antiga:** não enviar antes de refazê-la; o modelo novo depende da tarefa 336 do repositório central |
 | Arquivo | EPUB gerado por `quarto render --to epub` |
 
 Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 39 caracteres. O título do `_quarto.yml` ("A História do .NET: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
