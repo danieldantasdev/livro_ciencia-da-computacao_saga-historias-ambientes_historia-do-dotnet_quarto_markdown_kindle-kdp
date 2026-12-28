@@ -20,9 +20,9 @@ A regra do capítulo é separar três camadas, em cada caso: o que a Microsoft *
 
 O Silverlight nasceu como a versão para navegadores da tecnologia de interface do WPF (o capítulo [-@sec-bcl-e-camadas-de-aplicacao] explicou o WPF e o XAML (*Extensible Application Markup Language*, linguagem de marcação extensível de aplicações)). Uma postagem de blog da Microsoft, de novembro de 2007, resume a ideia: o WPF seria a plataforma de interface mais completa para o Windows, e o Silverlight levaria a mesma estrutura de interface à web, de modo que os desenvolvedores de aplicações ricas para a internet (*rich internet applications*, RIA) pudessem usar o mesmo modelo [@msl-silverlight-2-renomeado]. A mesma postagem anuncia a mudança de nome da versão 1.1 para 2.0, justificada pelo tamanho do que a versão trazia: o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens), a biblioteca de classes base, o *Dynamic Language Runtime* (apresentado no capítulo [-@sec-clr-cil-jit]), a estrutura de interface, a gestão de direitos digitais (*digital rights management*, DRM) e outros componentes [@msl-silverlight-2-renomeado]. Em outras palavras, o Silverlight 2 colocava um CLR dentro de um *plug-in* de navegador e permitia escrever em C# e Visual Basic o código que roda no cliente.
 
-As datas de lançamento das duas primeiras versões foram publicadas por um engenheiro da Microsoft e aparecem na @fig-silverlight-windows-phone-e-uwp, mais adiante neste capítulo [@silverlight-versoes].
+As datas de lançamento das duas primeiras versões foram publicadas num texto do arquivo de blogs da Microsoft e aparecem na @fig-silverlight-windows-phone-e-uwp, mais adiante neste capítulo [@silverlight-versoes].
 
-A publicação do engenheiro é de março de 2009, anterior às versões 3 a 5; o livro não data essas versões.
+Esse texto é de março de 2009, anterior às versões 3 a 5; o livro não data essas versões.
 
 Uma postagem de blog da Microsoft sobre o roteiro de suporte diz que a empresa daria suporte ao Silverlight 5 até 12 de outubro de 2021 e que continuava a lançar atualizações de segurança e de compatibilidade para ele [@msl-silverlight-roteiro]. É a única versão que a postagem menciona.
 
