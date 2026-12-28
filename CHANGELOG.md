@@ -26,7 +26,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - A capa segue o desenho comum a todos os livros: a coleção "O sistema e as linguagens" numa faixa no alto, a saga "Histórias dos Ambientes de Execução" embaixo e o número do volume à direita do nome do autor. A arte e as cores não mudam, e no PDF a faixa vai até a borda da página (tarefas #343 e #327).
-- O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo (tarefa #355).
+- O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo e do apêndice C (tarefa #355).
 - O livro passa da saga "Histórias das Plataformas e Frameworks" para a saga "Histórias dos Ambientes de Execução", da lista nova do repositório central (ADR005): texto, metadados e documento de publicação (tarefa #340).
 - Repositório: o nome passa a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`, com redirecionamento do endereço antigo pelo GitHub, e a descrição passa a trazer a coleção "O sistema e as linguagens" (tarefa #340, ADR005).
 - As outras sete conferências de texto também passam a vir do repositório central, sem cópia no livro; a de citações só acusa a palavra repetida numa lista de referências quando ela está no plural (tarefa #338).
