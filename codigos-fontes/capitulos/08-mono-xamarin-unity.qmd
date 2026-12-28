@@ -61,7 +61,7 @@ A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como um
 
 ### A aquisição pela Microsoft (2016)
 
-Em fevereiro de 2016, a Microsoft anunciou que havia assinado um acordo para comprar a Xamarin; o comunicado diz que o fechamento dependia de aprovação regulatória e não traz valores [@ms-blog-xamarin-2016]. Uma publicação em blog da própria Microsoft, de março do mesmo ano, descreve a combinação como o Xamarin com o Visual Studio, para permitir criar aplicações móveis em C# com experiências totalmente nativas para os principais dispositivos [@msl-xamarin-adquirir]. A data do anúncio (24 de fevereiro) aparece no endereço do comunicado da empresa [@ms-blog-xamarin-2016]. O livro não data o fechamento da compra.
+Em fevereiro de 2016, a Microsoft anunciou que havia assinado um acordo para comprar a Xamarin; o comunicado diz que o fechamento dependia de aprovação regulatória e não traz valores [@ms-blog-xamarin-2016]. Uma publicação em blog da própria Microsoft, do mesmo ano, descreve a combinação como o Xamarin com o Visual Studio, para permitir criar aplicações móveis em C# com experiências totalmente nativas para os principais dispositivos [@msl-xamarin-adquirir]. A data do anúncio (24 de fevereiro) aparece no endereço do comunicado da empresa [@ms-blog-xamarin-2016]. O livro não data o fechamento da compra.
 
 A segunda parte da história veio um mês depois, na conferência Build, em 31 de março de 2016. O blog do .NET resumiu os anúncios sobre o Xamarin e o Mono [@dotnet-build-2016]:
 
