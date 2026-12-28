@@ -31,7 +31,7 @@ Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Pres
 
 ## Descrição da página
 
-Texto a colar no painel, revisado em 27/12/2026 (2734 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
+Texto a colar no painel, revisado em 28/12/2026 (2734 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
 
 > Quem programa em .NET usa, todo dia, decisões que alguém tomou há mais de vinte anos: o código que vira uma linguagem intermediária, o coletor de lixo que libera a memória, a biblioteca de classes que já vem pronta. Raramente se pergunta por que o .NET é assim. Este livro faz essa pergunta e responde a ela com fontes, do mundo que existia antes da plataforma até o presente.
 >

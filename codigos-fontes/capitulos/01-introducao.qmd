@@ -5,7 +5,7 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
-- Situar o .NET na saga Histórias dos Ambientes de Execução e entender a divisão de assuntos com *A História do C#*, volume 94 da saga Histórias das Linguagens de Programação
+- Situar o .NET na saga *Histórias dos Ambientes de Execução* e entender a divisão de assuntos com *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 ## Conteúdo
@@ -120,7 +120,7 @@ A terceira: o .NET Framework continua existindo. A página de ciclo de vida list
 
 ### O .NET e o C#: a divisão entre os dois livros
 
-Este livro é o volume 28 da saga *Histórias dos Ambientes de Execução* e trata da plataforma .NET: o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema. A linguagem C# é o tema de *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*. Nas demais menções, ele aparece só como volume 94.
+Este livro é o volume 28 da saga *Histórias dos Ambientes de Execução* e trata da plataforma .NET: o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema. A linguagem C# é o tema de *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*.
 
 A fronteira é nítida na teoria e porosa na prática. A documentação oficial lembra que o C# é a linguagem principal do .NET, que boa parte do .NET é escrita em C# e que a linguagem e o runtime se encaixam [@msl-introducao-dotnet]. Por exemplo, o comando `foreach` da linguagem funciona sobre coleções fornecidas pelas bibliotecas, e o comando `using`, que libera recursos, trabalha com a interface `IDisposable`, das bibliotecas [@msl-introducao-dotnet]. Não se trata da linha `using System.Runtime.InteropServices;` do programa da abertura, que é uma diretiva. Como a linguagem e a plataforma se encaixam, este volume resume, em alguns momentos, o que caberia àquele livro e indica a remissão. A regra que seguimos é: se a pergunta é "o que a linguagem permite escrever?", ela fica para o volume 94, *A História do C#*; se é "onde e como o programa roda, e quem o mantém?", ela pertence a este.
 

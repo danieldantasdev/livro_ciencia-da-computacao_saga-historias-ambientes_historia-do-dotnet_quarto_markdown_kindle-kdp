@@ -33,7 +33,7 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 **Objetivos de aprendizagem**
 
 - Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
-- Situar o .NET na saga Histórias dos Ambientes de Execução e entender a divisão de assuntos com *A História do C#*, volume 94 da saga Histórias das Linguagens de Programação
+- Situar o .NET na saga *Histórias dos Ambientes de Execução* e entender a divisão de assuntos com *A História do C#*, volume 94 da saga *Histórias das Linguagens de Programação*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 **Tópicos**
