@@ -104,10 +104,8 @@ format:
           \usepackage{tikz}
           \AtBeginDocument{%
             \thispagestyle{empty}%
-            \pagecolor[HTML]{1A0F3D}%
+            \pagecolor[HTML]{43256B}%
             \begin{tikzpicture}[remember picture,overlay]
-            \definecolor{faixacolecao}{HTML}{B794F6}%
-            \fill[faixacolecao] (current page.north west) rectangle ([yshift=-0.07422\paperheight]current page.north east);
             \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-28/capa.jpg}};
             \end{tikzpicture}%
             \clearpage

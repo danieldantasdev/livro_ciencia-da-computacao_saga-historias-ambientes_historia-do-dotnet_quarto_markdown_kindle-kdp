@@ -1,15 +1,16 @@
 # Capas alternativas do volume 28
 
-Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **A, código real**, na versão em índigo e lilás (**A3**), que virou a capa deste livro (ADR003) "por enquanto"; as outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A A3, de que vem a capa em uso, também fica na pasta, e as prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como o modelo. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px. Todas são anteriores à faixa da coleção e à saga nova, e nenhuma está pronta para uso.
+Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida foi a **A, código real**, na versão em índigo e lilás (**A3**), que foi a capa deste livro (ADR003) até 30/12/2026, quando ele passou ao desenho vintage das sagas (ADR006). As outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A última versão da capa de código real, com a coleção, a saga nova e o número do volume, é a **E**. As prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como a E. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px. Menos a E, todas são anteriores à faixa da coleção e à saga nova, e não estão prontas para uso.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
 | `a-codigo-real` | Programa "Olá, .NET" em CIL, com números de linha, `.entrypoint` em destaque e o `dotnet run` com a saída | off-white `#F7F4EC` | Alternativa: a versão clara, que serve de referência de cores |
-| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores deste livro | índigo `#1A0F3D` | Escolhida (a capa em uso tem a mesma arte e as mesmas cores, com a faixa da coleção no alto, a saga nova e o número do volume, ADR005) |
+| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores deste livro | índigo `#1A0F3D` | Alternativa; foi a escolhida em 20/12/2026, e a E é a versão final dela |
 | `a2-codigo-real-ajustada` | A mesma ideia com foco na linha `ldstr "Olá, .NET"`, em fonte grande, e o resto do código discreto | off-white `#F7F4EC` | Descartada: sem o foco, a primeira lê melhor |
 | `b-desenho-tecnico` | Cinco faixas empilhadas (C#, Roslyn, CIL, CLR/JIT/GC, sistema operacional) com as chaves de compilação e execução | índigo liso `#1A0F3D` | Alternativa |
 | `c-gravura` | Gravura do Magot (*Macaca sylvanus*), em vinheta | creme `#EDE3CC` | Alternativa; exige crédito, veja [CREDITOS.md](CREDITOS.md) |
 | `d-degrade-linha-do-tempo` | A capa anterior: tipografia sobre degradê índigo, com a linha do tempo do .NET (ADR001) | degradê índigo `#2B1660`, `#1A0F3D` e `#0F0826` | Alternativa; foi a capa em uso até 20/12/2026 |
+| `e-codigo-real-com-colecao` | A A3 com a faixa da coleção no alto, a saga nova e o número do volume (ADR005) | índigo `#1A0F3D` | Alternativa; foi a capa em uso até 30/12/2026, e a prévia é idêntica a ela |
 
 Cada variante tem o SVG (`NOME.svg`) e a prévia (`NOME.jpg`). O roxo do miolo `#5B3BB0` é a cor de família nas capas claras; nas escuras o destaque é o lilás `#B794F6`.
 
@@ -24,7 +25,7 @@ O script exige macOS (`qlmanage` e `sips`). A `c-gravura.svg` leva a gravura emb
 
 ## Para trocar a capa em uso
 
-Uma alternativa vira a capa de verdade passando a arte dela para o `codigo.svg` e as cores e os textos para o `dados.env` do volume, sem mexer no `modelo.svg`, que é cópia do repositório central, por uma tarefa própria e um ADR que substitua o [ADR003](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem logotipo de terceiros" da tabela de decisões da KDP.
+Adotar uma alternativa é deixar o desenho comum das sagas, e pede uma tarefa própria e um ADR que substitua o [ADR006](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-vintage-das-sagas.md). O arquivo dela já é um SVG completo: o JPEG que o `gerar-capa.sh` faz a partir dele tem o tamanho que a KDP pede. Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem logotipo de terceiros" da tabela de decisões da KDP.
 
 ## O trecho de CIL
 

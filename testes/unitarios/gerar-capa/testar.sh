@@ -18,7 +18,9 @@ confere() {
 mkdir -p "$tmp/bin" "$tmp/capa/volume-t" "$tmp/capa/alternativas"
 cp "$capa/gerar-capa.sh" "$capa/modelo.svg" "$tmp/capa/"
 cp -R "$capa/fontes" "$tmp/capa/fontes"
-cp "$capa/volume-28/dados.env" "$capa/volume-28/codigo.svg" "$tmp/capa/volume-t/"
+cp "$capa/volume-28/dados.env" "$tmp/capa/volume-t/"
+printf 'imagem de teste' >"$tmp/capa/volume-t/gravura.png"
+printf 'O pedido inteiro\n' >"$tmp/capa/volume-t/gravura.md"
 
 # qlmanage falso: copia o SVG de entrada para a pasta de saída como se fosse a imagem, e guarda uma cópia.
 cat >"$tmp/bin/qlmanage" <<'X'
@@ -66,6 +68,21 @@ fundo=$(sed -n 's/^FUNDO="\(.*\)"$/\1/p' "$tmp/capa/volume-t/dados.env")
 confere "$(grep -c "<rect width=\"2560\" height=\"2560\" fill=\"$fundo\"/>" "$tmp/quadrado.svg")" 1 "o fundo do quadrado vem do FUNDO do volume"
 confere "$([ -f "$tmp/capa/volume-t/capa.jpg" ] && echo sim || echo nao)" sim "grava o capa.jpg do volume"
 
+confere "$(grep -cF "href=\"data:image/png;base64,$(printf 'imagem de teste' | base64)\"" "$tmp/quadrado.svg")" 1 "a gravura entra embutida"
+
+# Gravura e o pedido que a gerou
+mv "$tmp/capa/volume-t/gravura.png" "$tmp/gravura.png"
+roda volume-t; confere "$status:$(mensagem 'sem volume-t/gravura.png nem volume-t/gravura.jpg')" "1:1" "sem a gravura falha"
+mv "$tmp/gravura.png" "$tmp/capa/volume-t/gravura.png"
+printf 'outra imagem' >"$tmp/capa/volume-t/gravura.jpg"
+roda volume-t; confere "$status:$(mensagem 'deixe só a escolhida')" "1:1" "duas gravuras falham"
+rm -f "$tmp/capa/volume-t/gravura.jpg"
+: >"$tmp/capa/volume-t/gravura.md"
+roda volume-t; confere "$status:$(mensagem 'sem volume-t/gravura.md')" "1:1" "pedido da gravura vazio falha"
+printf '| Semente | (preencher: a da imagem escolhida) |\n' >"$tmp/capa/volume-t/gravura.md"
+roda volume-t; confere "$status:$(mensagem 'campo por preencher')" "1:1" "pedido da gravura com campo por preencher falha"
+printf 'O pedido inteiro\n' >"$tmp/capa/volume-t/gravura.md"
+
 # Pasta da capa como primeiro argumento
 roda "$tmp/capa" volume-t; confere "$status" 0 "gera o volume com a pasta da capa como primeiro argumento"
 roda_em "$tmp/capa" . volume-t; confere "$status" 0 "gera o volume com ponto como pasta da capa, de dentro dela"
@@ -75,6 +92,10 @@ sed '/^APOIO=/d' "$tmp/capa/volume-t/dados.env" >"$tmp/dados-sem-apoio"
 cp "$tmp/capa/volume-t/dados.env" "$tmp/dados-original"
 cp "$tmp/dados-sem-apoio" "$tmp/capa/volume-t/dados.env"
 roda volume-t; confere "$status:$(mensagem 'não define APOIO')" "1:1" "dados.env sem uma variável falha e diz qual"
+sed 's/^APOIO=.*/APOIO=" "/' "$tmp/dados-original" >"$tmp/capa/volume-t/dados.env"
+roda volume-t; confere "$status:$(mensagem 'o subtítulo (APOIO) está em branco')" "1:1" "subtítulo em branco falha"
+sed 's/^TAMANHO_TITULO=.*/TAMANHO_TITULO="grande"/' "$tmp/dados-original" >"$tmp/capa/volume-t/dados.env"
+roda volume-t; confere "$status:$(mensagem 'TAMANHO_TITULO é um número inteiro')" "1:1" "tamanho de letra que não é número falha"
 cp "$tmp/dados-original" "$tmp/capa/volume-t/dados.env"
 
 # Valor com caracteres especiais

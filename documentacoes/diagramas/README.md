@@ -5,7 +5,7 @@ Os diagramas de arquitetura do repositório do livro, em Mermaid, por tipo de pa
 | Assunto | Tipo | Diagrama | Pergunta que responde | Última conferência |
 | --- | --- | --- | --- | --- |
 | Visão geral | Contexto | [visao-geral](contexto/visao-geral.md) | Quem e o que fica ao redor do repositório de *A História do .NET*? | 2026-12-28 |
-| Geração do livro | Contêineres | [da-fonte-ao-livro](conteineres/da-fonte-ao-livro.md) | Que peças de `codigos-fontes/` viram o EPUB e o PDF, e quais ficam de fora do livro? | 2026-12-28 |
+| Geração do livro | Contêineres | [da-fonte-ao-livro](conteineres/da-fonte-ao-livro.md) | Que peças de `codigos-fontes/` viram o EPUB e o PDF, e quais ficam de fora do livro? | 2026-12-30 |
 | Testes | Contêineres | [testes](conteineres/testes.md) | Onde vive cada tipo de teste do livro, e o que vem do repositório central? | 2026-12-28 |
 | Testes | Sequência | [job-de-integracao-no-ci](sequencias/job-de-integracao-no-ci.md) | Em que ordem o CI de um PR roda os testes de integração dos exemplos de código? | 2026-12-28 |
 | Fluxo de trabalho | Processo | [fluxo-de-ponta-a-ponta](processos/fluxo-de-ponta-a-ponta.md) | Por onde uma mudança no livro entra, e que caminho percorre até o leitor? | 2026-12-28 |
