@@ -7,7 +7,7 @@ A capa e a contracapa de cada volume são SVG gerados a partir de modelos comuns
 - `modelo.svg`, `modelo-da-contracapa.svg` e `modelo-da-capa-aberta.svg`: a estrutura fixa da capa, da contracapa e da capa do livro impresso, com marcas `@@...@@` no lugar do que muda por volume; são cópias dos modelos do repositório central (lá, o primeiro se chama `modelo-da-capa.svg`), e a igualdade se confere à mão, porque a regra 9 só confere o `gerar-capa.sh`
 - `fontes/`: Source Serif 4, a única que o modelo usa, e Inter e JetBrains Mono, que as capas alternativas usam (a Inter, também as figuras do miolo), com as licenças OFL 1.1
 - `alternativas/`: as capas deste livro que não estão em uso, inclusive a de código real, que valeu até 30/12/2026, para uma troca futura (veja o [README dela](alternativas/README.md))
-- `volume-28/`: `dados.env` (textos, tamanhos de letra e cor), `desenho.svg` (o desenho do livro, só com os elementos, numa área de 1000 por 800), `capa.jpg` e `contracapa.jpg` (o resultado)
+- `volume-28/`: `dados.env` (textos, tamanhos de letra e cor), `desenho.svg` (o desenho do livro, só com os elementos, numa área de 1000 por 800), `capa.jpg` e `contracapa.jpg` (a capa e a contracapa digitais) e as peças do livro impresso: `impressa-aberta.pdf` (a que vai à KDP), `impressa-aberta-linhas.jpg` (só para conferir, com as dobras e o corte), `impressa-frente.jpg`, `impressa-lombada.jpg` e `impressa-contracapa.jpg`
 
 ## Gerar a capa
 
@@ -20,7 +20,7 @@ Para refazer a prévia de uma alternativa: `sh gerar-capa.sh alternativas/b-dese
 
 O script é a cópia do `gerar-capa.sh` do repositório central (ADR013 de lá) e não se edita aqui. Ele põe os textos e o desenho no modelo, embute as fontes e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. Sem o `desenho.svg`, sem título, sem subtítulo ou sem o texto da contracapa, a capa não sai.
 
-As cinco peças do livro impresso só saem com o `PAGINAS` do `dados.env` preenchido. Ele leva um espaço enquanto não houver livro impresso, e o script avisa que elas ficam de fora.
+As cinco peças do livro impresso, em A5 e papel creme, só saem com o `PAGINAS` do `dados.env` preenchido; com um espaço, o script avisa que elas ficam de fora. O valor é o do miolo: as páginas do PDF menos a capa e a contracapa (412 menos 2, em 30/12/2026). A largura da lombada sai dele: mudou o número de páginas, trocar o `PAGINAS` e gerar de novo.
 
 O `dados.env` não é executado: o script lê uma linha `CHAVE="valor"` por vez, com o valor entre aspas duplas, e para com a linha fora desse formato, com a chave que não conhece, com o valor que tenha aspas duplas, barra invertida ou `@@` e com a marca `@@NOME@@` do `modelo.svg` que ele não troca. `$` e crases valem como texto comum. O dado que o livro não usa leva um espaço (`" "`), como a segunda linha do subtítulo (`APOIO_2`).
 

@@ -32,9 +32,9 @@ Os três modelos (`modelo.svg`, `modelo-da-contracapa.svg` e `modelo-da-capa-abe
 
 - Substitui o ADR003, que trata só da capa, e o que o ADR005 diz do desenho, da arte e das cores dela. O número do volume e a saga do ADR005 não mudam, e o roxo do miolo (`#5B3BB0`), que vem do ADR001, também não.
 - A cor da capa deixa de ser própria do livro: é a da coleção, igual em todos os volumes dela, e só muda no repositório central.
-- O subtítulo muda na capa, no título do livro, no `README.md`, no `CLAUDE.md`, na descrição do repositório no GitHub e no painel da KDP, onde só o Daniel mexe.
+- O subtítulo muda na capa, na folha de rosto e nos metadados do livro, onde o subtítulo longo ("Origens, versões, decisões de design, ecossistema e pessoas") sai, no `README.md`, no `CLAUDE.md`, na descrição do repositório no GitHub e no painel da KDP, onde só o Daniel mexe.
 - O EPUB que vai à KDP continua sem a capa dentro, mas ganha a contracapa: ele tem de ser gerado de novo e conferido no Kindle Previewer antes do envio.
 - A capa de código real fica guardada em `codigos-fontes/capa/alternativas/`, como `e-codigo-real-com-colecao`, com a prévia idêntica à capa que estava em uso. O `codigo.svg` do volume sai, porque o modelo novo não o usa e o desenho dele está nessa alternativa.
 - A Inter e a JetBrains Mono continuam em `capa/fontes/`: a capa só usa a Source Serif 4, mas as alternativas usam as três, e as figuras do miolo usam a Inter.
-- As cinco peças do livro impresso só saem com o número de páginas (`PAGINAS`), que fica em branco enquanto não houver livro impresso.
+- O volume ganha as cinco peças do livro impresso, que o [ADR001](ADR001-identidade-visual-da-saga.md) deixava para depois: a capa aberta em PDF, a mesma com as linhas de conferência, a frente, a lombada e a contracapa. A largura da lombada depende do número de páginas (`PAGINAS`), e elas se geram de novo quando ele muda.
 - Porta sem volta: depois do envio à KDP, nem a capa publicada nem o subtítulo voltam com um revert.

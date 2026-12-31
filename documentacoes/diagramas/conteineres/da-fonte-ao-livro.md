@@ -23,7 +23,7 @@ C4Container
         Container(figuras, "Figuras", "figuras/", "SVG, que é a fonte, e PNG, que o texto usa")
         Container(refs, "Referências", "referencias.bib", "339 entradas, citadas no texto com [@chave]")
         Container(quarto, "Quarto", "_quarto.yml", "Ordem dos capítulos e os formatos EPUB e PDF")
-        Container(capa, "Capa", "capa/", "A capa e a contracapa saem dos modelos em SVG, dos textos e do desenho do volume (volume-28/); as prévias das capas alternativas ficam em alternativas/; a capa entra no PDF e no EPUB com capa (só para leitura), nunca no EPUB da KDP; a contracapa entra nos três")
+        Container(capa, "Capa", "capa/", "A capa e a contracapa saem dos modelos em SVG, dos textos e do desenho do volume (volume-28/), com as peças do livro impresso; as prévias das capas alternativas ficam em alternativas/; a capa entra no PDF e no EPUB com capa (só para leitura), nunca no EPUB da KDP; a contracapa entra nos três")
         Container(livro, "Livro gerado", "_book/", "O EPUB, já ajustado, e o PDF, que o Quarto gera direto; o EPUB com capa, só para leitura, sai à parte em com-capa/ e, na release, com -com-capa no nome")
         Container(ajuste, "Ajustes do livro", "templates/, em sh, Lua e CSS", "O filtro deixa a referência clicável inteira, no EPUB e no PDF; o script marca o começo da leitura, acerta o índice, o agrupa por parte e põe a contracapa no fim, só no EPUB")
     }

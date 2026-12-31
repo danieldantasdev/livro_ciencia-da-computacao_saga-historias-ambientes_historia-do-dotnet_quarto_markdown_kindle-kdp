@@ -11,8 +11,8 @@ serie:
   volume: "28"
 
 book:
-  title: "A História do .NET: do Windows ao código aberto"
-  subtitle: "Origens, versões, decisões de design, ecossistema e pessoas"
+  title: "A História do .NET"
+  subtitle: "Do Windows ao código aberto"
   author: "Daniel Dantas"
   chapters:
     - index.qmd

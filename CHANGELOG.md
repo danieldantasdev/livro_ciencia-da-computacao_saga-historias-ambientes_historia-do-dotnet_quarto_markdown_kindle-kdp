@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).
 - Contracapa: o PDF e o EPUB passam a terminar com ela em página inteira, com uma chamada e dois parágrafos sobre o livro (ADR006, tarefa #357).
 - Página "A coleção deste livro", depois do prefácio, com a coleção, a saga, o volume e as sagas da coleção (tarefa #351).
 - Glossário: o apêndice C ganha os verbetes "modelo de aplicação", "solicitação de mudança" e "tipo de valor", que a leitura do livro inteiro fixou, e passa a ter 82 termos (tarefa #331).
@@ -27,7 +28,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - A capa passa ao desenho comum a todos os livros das sagas (ADR006): o fundo na cor da coleção "O sistema e as linguagens", o selo com o número do volume e um desenho próprio, um gabinete ligado por cabos a três máquinas. O `gerar-capa.sh`, os modelos e o `ajustar-epub.sh` são os da versão 2.46.0 do repositório central, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
-- O subtítulo do livro passa de "da Origem ao Presente" para "Do Windows ao código aberto", na capa, no título do livro e na ficha da KDP (tarefa #357).
+- O livro passa a se chamar "A História do .NET", com o subtítulo "Do Windows ao código aberto" no lugar de "da Origem ao Presente", na capa, na folha de rosto e na ficha da KDP; o subtítulo longo, "Origens, versões, decisões de design, ecossistema e pessoas", sai do livro, e os arquivos passam a se chamar `A-História-do-.NET` (tarefa #357).
 - O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo e do apêndice C (tarefa #355).
 - O livro passa da saga "Histórias das Plataformas e Frameworks" para a saga "Histórias dos Ambientes de Execução", da lista nova do repositório central (ADR005): texto, metadados e documento de publicação (tarefa #340).
 - Repositório: o nome passa a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`, com redirecionamento do endereço antigo pelo GitHub, e a descrição passa a trazer a coleção "O sistema e as linguagens" (tarefa #340, ADR005).

@@ -366,17 +366,28 @@ mv "$capa/fontes/JetBrainsMono.ttf" "$tmp/mono.ttf"
 roda "$capa" volume-t; confere "$status:$(mensagem 'sem fontes/JetBrainsMono.ttf')" "1:1" "a fonte do código continua obrigatória no modelo que a usa"
 mv "$tmp/mono.ttf" "$capa/fontes/JetBrainsMono.ttf"
 
-# A capa deste livro, com os dados e o desenho de verdade: sem PAGINAS, saem só a capa e a contracapa
+# A capa deste livro, com os dados e o desenho de verdade: saem as sete peças
 livro="$tmp/livro"
 mkdir -p "$livro/volume-28"
 cp "$modelos"/*.svg "$livro/"; cp -R "$modelos/fontes" "$livro/fontes"
 cp "$modelos/volume-28/dados.env" "$modelos/volume-28/desenho.svg" "$livro/volume-28/"
 roda "$livro" volume-28
-confere "$status:$(cd "$livro/volume-28" && ls *.jpg | tr '\n' ' ')" "0:capa.jpg contracapa.jpg " "os dados do volume 28 geram a capa e a contracapa"
+confere "$status:$(cd "$livro/volume-28" && { ls *.jpg; ls *.pdf; } | tr '\n' ' ')" "0:capa.jpg contracapa.jpg impressa-aberta-linhas.jpg impressa-contracapa.jpg impressa-frente.jpg impressa-lombada.jpg impressa-aberta.pdf " "os dados do volume 28 geram as sete peças"
+for peca in capa.jpg contracapa.jpg impressa-aberta.pdf impressa-aberta-linhas.jpg impressa-frente.jpg impressa-lombada.jpg impressa-contracapa.jpg; do
+  confere "$([ -f "$modelos/volume-28/$peca" ] && echo sim || echo nao)" sim "a pasta do volume 28 tem a peça $peca"
+done
+# A lombada guardada é a do PAGINAS de hoje: a largura sai do cabeçalho do JPEG, sem o sips, que o Linux não tem
+paginas=$(sed -n 's/^PAGINAS="\(.*\)"$/\1/p' "$modelos/volume-28/dados.env")
+largura=$(od -An -v -tx1 "$modelos/volume-28/impressa-lombada.jpg" | tr -d ' \n' | grep -o 'ffc[02]001108........' | head -n 1 | cut -c15-18)
+confere "$((0x${largura:-0}))" "$(((paginas * 3 + 4) / 8 * 2))" "a lombada guardada tem a largura das $paginas páginas"
 confere "$(grep -c '@@' "$tmp/quadrado.svg.1"):$(grep -c '@@' "$tmp/quadrado.svg.2")" "0:0" "nenhuma marca sobra na capa nem na contracapa do volume 28"
 for texto in 28 "Do Windows" "ao código aberto" "SAGA 5: HISTÓRIAS DOS AMBIENTES DE EXECUÇÃO"; do
   confere "$(grep -c ">$texto</text>" "$tmp/quadrado.svg.1")" 1 "a capa do volume 28 traz o texto $texto"
 done
+
+# O título e o subtítulo da folha de rosto são os da capa
+dado() { sed -n "s/^$1=\"\(.*\)\"\$/\1/p" "$modelos/volume-28/dados.env"; }
+confere "$(sed -n 's/^  title: "\(.*\)"$/\1/p; s/^  subtitle: "\(.*\)"$/\1/p' "$raiz/codigos-fontes/_quarto.yml" | tr '\n' '|')" "$(dado TITULO_1) $(dado TITULO_2)|$(dado APOIO) $(dado APOIO_2)|" "o _quarto.yml traz o título e o subtítulo da capa"
 
 # O _quarto.yml usa a capa daqui: um caminho errado tiraria a capa ou a contracapa do livro sem aviso
 yml="$raiz/codigos-fontes/_quarto.yml"
