@@ -62,7 +62,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
-- Capa: o `gerar-capa.sh`, igual ao do repositório central, passa a recusar nome de pasta e de variável com maiúscula ou acento também em terminal UTF-8 (tarefa #361).
+- Capa: o `gerar-capa.sh`, igual ao do repositório central, passa a recusar nome de volume e de alternativa com maiúscula ou acento também em terminal UTF-8 (tarefa #361).
 - PDF: o sumário e a abertura de cada parte deixam de repetir o número: o sumário traz "Parte I · Antes do .NET", e a abertura, "Parte I" numa linha e o nome na seguinte (tarefa #361).
 - A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
 - Referências: seis textos do arquivo de blogs tiveram a data de publicação conferida na página original de cada um, e as datas se mantêm. No capítulo 10, sai a afirmação de que a .NET Foundation foi anunciada no Build, que a fonte citada não diz, e a demonstração do Roslyn por Miguel de Icaza passa a ser datada "no mesmo dia, na conferência Build" (tarefa #349).
