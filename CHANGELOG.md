@@ -10,7 +10,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).
 - Contracapa: o PDF e o EPUB passam a terminar com ela em página inteira, com uma chamada e dois parágrafos sobre o livro (ADR006, tarefa #357).
-- Página "A coleção deste livro", depois do prefácio, com a coleção, a saga, o volume e as sagas da coleção (tarefa #351).
+- Página "A coleção deste livro", depois do prefácio, com o número e o nome da coleção, da saga e do volume, os mesmos da capa, e as sagas da coleção (tarefas #351 e #361).
 - Glossário: o apêndice C ganha os verbetes "modelo de aplicação", "solicitação de mudança" e "tipo de valor", que a leitura do livro inteiro fixou, e passa a ter 82 termos (tarefa #331).
 - Plano das figuras em `documentacoes/plano-das-figuras.md`: capítulo a capítulo, o arquivo, o tipo, o que a figura mostra e as fontes, escrito depois do desenho (tarefa #328).
 - Leitura: a referência a capítulo, seção, apêndice, figura e tabela passa a ser clicável inteira (a palavra e o número), e não só no número; numa lista, como "capítulos 2 e 3", a palavra vai com o primeiro (tarefa #309).
@@ -62,6 +62,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Capa: o `gerar-capa.sh`, igual ao do repositório central, passa a recusar nome de volume e de alternativa com maiúscula ou acento também em terminal UTF-8 (tarefa #361).
+- PDF: o sumário e a abertura de cada parte deixam de repetir o número: o sumário traz "Parte I · Antes do .NET", e a abertura, "Parte I" numa linha e o nome na seguinte (tarefa #361).
 - A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
 - Referências: seis textos do arquivo de blogs tiveram a data de publicação conferida na página original de cada um, e as datas se mantêm. No capítulo 10, sai a afirmação de que a .NET Foundation foi anunciada no Build, que a fonte citada não diz, e a demonstração do Roslyn por Miguel de Icaza passa a ser datada "no mesmo dia, na conferência Build" (tarefa #349).
 - `referencias.bib`: as notas de quatro textos do arquivo de blogs da Microsoft Learn passam a registrar a data da última atualização que o código da página traz, e uma deixa de dizer que não há data visível; a lista de referências do livro não muda. Nos capítulos 8 e 9, saem o mês da postagem sobre a Xamarin e o cargo de "engenheiro" dado a autores de textos do arquivo de blogs que não o trazem, e a frase sobre as bibliotecas portáteis passa a dizer só o que o roteiro do Silverlight diz (tarefa #347).
