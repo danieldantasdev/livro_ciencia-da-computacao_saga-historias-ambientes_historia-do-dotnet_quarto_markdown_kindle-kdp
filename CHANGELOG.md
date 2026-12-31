@@ -62,6 +62,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- PDF: o sumário e a abertura de cada parte deixam de repetir o número: o sumário traz "Parte I · Antes do .NET", e a abertura, "Parte I" numa linha e o nome na seguinte (tarefa #361).
 - A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
 - Referências: seis textos do arquivo de blogs tiveram a data de publicação conferida na página original de cada um, e as datas se mantêm. No capítulo 10, sai a afirmação de que a .NET Foundation foi anunciada no Build, que a fonte citada não diz, e a demonstração do Roslyn por Miguel de Icaza passa a ser datada "no mesmo dia, na conferência Build" (tarefa #349).
 - `referencias.bib`: as notas de quatro textos do arquivo de blogs da Microsoft Learn passam a registrar a data da última atualização que o código da página traz, e uma deixa de dizer que não há data visível; a lista de referências do livro não muda. Nos capítulos 8 e 9, saem o mês da postagem sobre a Xamarin e o cargo de "engenheiro" dado a autores de textos do arquivo de blogs que não o trazem, e a frase sobre as bibliotecas portáteis passa a dizer só o que o roteiro do Silverlight diz (tarefa #347).
