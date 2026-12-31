@@ -133,7 +133,7 @@ Podem ser trocadas depois da publicação.
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
 | Declaração de IA | Texto, capa e figuras do miolo (diagramas e gráficos) declarados como gerados por IA (decisão de 16/12/2026, que cobre os diagramas; os gráficos foram incluídos em 17/12/2026; as respostas dadas no painel estão na tabela de decisões) |
 
-Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
+Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes. A #85 previa cobrir as duas e foi fechada sem a leitura; a leitura final (#364) não as lista.
 
 ## Página do autor
 
@@ -194,7 +194,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, em 19/12/2026, 4,7 MB (4.722.491 bytes), e com a contracapa, em 30/12/2026, 5,1 MB; os 3,22 MB depois da conversão são de antes dela. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
-3. Terminar a leitura final do livro (#85).
+3. Terminar a leitura final do livro (#364).
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
 
 **No painel (Kindle eBook)**
@@ -243,5 +243,5 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Contracapa | **Decidido (30/12/2026, tarefa #357, ADR006):** o PDF e o EPUB, inclusive o que vai à KDP, terminam com a contracapa em página inteira. Por isso o EPUB gerado antes dessa tarefa não serve mais para o envio: gerar de novo e conferir no Kindle Previewer. Desde a tarefa #359 (31/12/2026), a imagem tem 1920 x 2560 px e anula as margens de leitura do Kindle: enche a tela do E-reader e, no Tablet e no Phone, deixa uma faixa branca embaixo, aceita pelo Daniel |
 | Capa do livro impresso | **Peças geradas em 30/12/2026 (tarefa #357), a pedido do Daniel:** A5, papel creme, 410 páginas, com lombada de 1,03 polegada. O arquivo para o painel é `codigos-fontes/capa/volume-28/impressa-aberta.pdf`, e o retângulo branco fica vazio, porque é a KDP que põe o código de barras nele. O `impressa-aberta-linhas.jpg` é só para conferir e nunca vai ao painel. O A5 só está na lista de tamanhos do site do Japão; nos outros, entra como [tamanho personalizado](https://kdp.amazon.com/en_US/help/topic/G201834180), segundo o repositório central. Antes de enviar: conferir as medidas na ajuda da KDP e gerar as peças de novo se o miolo mudar de número de páginas. O PDF do miolo impresso, sem a capa e a contracapa dentro, ainda não existe |
 | Número do volume | **Decidido (28/12/2026, tarefa #327, ADR005):** 28 na saga "Histórias dos Ambientes de Execução", o lugar do .NET na ordem cronológica da lista do repositório central; o número é fixo e não muda mesmo que a lista mude. O leitor vê na loja o volume 28 sem os 27 anteriores, o que o Daniel aceitou ao aprovar o número |
-| Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
+| Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#364; era a #85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |
