@@ -1,4 +1,4 @@
-# A História do .NET: da Origem ao Presente
+# A História do .NET: do Windows ao código aberto
 
 Livro da saga Histórias dos Ambientes de Execução (volume 28): a história completa e detalhada da plataforma .NET, da origem às versões atuais, com as decisões de design, o ecossistema, as pessoas e o contexto de mercado.
 

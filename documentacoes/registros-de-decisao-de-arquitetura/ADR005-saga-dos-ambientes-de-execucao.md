@@ -2,6 +2,7 @@
 
 - **Situação:** Aceito
 - **Data:** 2026-12-27
+- **Alterado pelo [ADR006](ADR006-capa-comum-das-sagas.md):** o desenho, a arte e as cores da capa passam a ser os de lá; a saga e o número do volume continuam os daqui.
 
 ## Contexto
 
