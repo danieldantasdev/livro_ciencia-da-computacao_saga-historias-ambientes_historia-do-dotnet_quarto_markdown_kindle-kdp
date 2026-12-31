@@ -6,10 +6,6 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
-### Corrigido
-
-- A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
-
 ### Adicionado
 
 - Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).
@@ -31,7 +27,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- A capa passa ao desenho comum a todos os livros das sagas (ADR006): o fundo na cor da coleção "O sistema e as linguagens", o selo com o número do volume e um desenho próprio, um gabinete ligado por cabos a três máquinas. O `gerar-capa.sh`, os modelos e o `ajustar-epub.sh` são os da versão 2.46.0 do repositório central, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
+- A capa passa ao desenho comum a todos os livros das sagas (ADR006): o fundo na cor da coleção "O sistema e as linguagens", o selo com o número do volume e um desenho próprio, um gabinete ligado por cabos a três máquinas. O `gerar-capa.sh`, os modelos e o `ajustar-epub.sh` são os da versão 2.47.0 do repositório central, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
 - O livro passa a se chamar "A História do .NET", com o subtítulo "Do Windows ao código aberto" no lugar de "da Origem ao Presente", na capa, na folha de rosto e na ficha da KDP; o subtítulo longo, "Origens, versões, decisões de design, ecossistema e pessoas", sai do livro, e os arquivos passam a se chamar `A-História-do-.NET` (tarefa #357).
 - O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo e do apêndice C (tarefa #355).
 - O livro passa da saga "Histórias das Plataformas e Frameworks" para a saga "Histórias dos Ambientes de Execução", da lista nova do repositório central (ADR005): texto, metadados e documento de publicação (tarefa #340).
@@ -66,6 +62,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
 - Referências: seis textos do arquivo de blogs tiveram a data de publicação conferida na página original de cada um, e as datas se mantêm. No capítulo 10, sai a afirmação de que a .NET Foundation foi anunciada no Build, que a fonte citada não diz, e a demonstração do Roslyn por Miguel de Icaza passa a ser datada "no mesmo dia, na conferência Build" (tarefa #349).
 - `referencias.bib`: as notas de quatro textos do arquivo de blogs da Microsoft Learn passam a registrar a data da última atualização que o código da página traz, e uma deixa de dizer que não há data visível; a lista de referências do livro não muda. Nos capítulos 8 e 9, saem o mês da postagem sobre a Xamarin e o cargo de "engenheiro" dado a autores de textos do arquivo de blogs que não o trazem, e a frase sobre as bibliotecas portáteis passa a dizer só o que o roteiro do Silverlight diz (tarefa #347).
 - Glossário e apêndice C: a definição de COM deixa de o apresentar como um modelo do Windows e passa a descrevê-lo como sistema da Microsoft para criar componentes binários, independente de plataforma segundo a documentação. No capítulo 14, a limitação do Native AOT sobre o COM embutido deixa claro que vale no Windows (tarefa #344).

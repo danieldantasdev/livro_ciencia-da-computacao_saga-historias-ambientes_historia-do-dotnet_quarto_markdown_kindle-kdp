@@ -39,7 +39,7 @@ A cor da coleção é igual em todos os livros dela e só muda no repositório c
 
 ## Capa e contracapa no PDF e no EPUB
 
-O PDF abre com a capa e termina com a contracapa, as duas em página inteira. Os caminhos `capa/volume-28/capa.jpg` e `capa/volume-28/contracapa.jpg` estão no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda os dois. Como o A5 é mais largo que a capa, a cor da coleção cobre as sobras dos lados: se o `FUNDO` do `dados.env` mudar, a cor `fundocapa` do mesmo bloco muda junto.
+O PDF abre com a capa e termina com a contracapa, as duas em página inteira. Os caminhos `capa/volume-28/capa.jpg` e `capa/volume-28/contracapa.jpg` estão no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda os dois. Como o A5 é mais largo que a capa, a cor da coleção cobre as sobras dos lados: se o `FUNDO` do `dados.env` mudar, a cor `fundocapa` do mesmo bloco muda junto. A contracapa, ao contrário, é mais larga que o A5, e o PDF corta perto de 5 mm do fundo dela de cada lado.
 
 O EPUB também termina com a contracapa: a chave `contracapa` do `_quarto.yml` diz onde está a imagem, e o `templates/ajustar-epub.sh` a põe na última página, fora do índice, com o texto dela como texto alternativo. A imagem anula as margens de leitura do Kindle (`-amzn-page-align: all`) e enche a tela do E-reader; no Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo.
 
