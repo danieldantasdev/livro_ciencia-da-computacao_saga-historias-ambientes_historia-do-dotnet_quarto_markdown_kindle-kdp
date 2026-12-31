@@ -1,6 +1,6 @@
 # ADR003: capa de código real
 
-- **Situação:** Substituído por [ADR006](ADR006-capa-vintage-das-sagas.md)
+- **Situação:** Substituído por [ADR006](ADR006-capa-comum-das-sagas.md)
 - **Data:** 2026-12-20
 - **Tarefa:** #245
 - **Alterado pelo [ADR004](ADR004-tres-sagas.md):** o número do volume passa para a linha do autor, e a linha do alto traz só a categoria, sem a coleção.

@@ -18,16 +18,16 @@ Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #2
 | Campo | Valor |
 | --- | --- |
 | Título | A História do .NET |
-| Subtítulo | da Origem ao Presente |
+| Subtítulo | Do Windows ao código aberto (o rascunho no painel ainda tem o anterior, "da Origem ao Presente", e precisa ser trocado) |
 | Coleção | O sistema e as linguagens: aparece na capa e no miolo; no painel, a série é a saga |
 | Série e volume | Histórias dos Ambientes de Execução, volume 28 (detalhes na seção "Série") |
 | Autor | Daniel Dantas |
 | Idioma | Português (Brasil) |
 | Edição | 1ª edição |
-| Capa | `codigos-fontes/capa/volume-28/capa.jpg`, no desenho vintage das sagas, com a coleção, a saga e o número do volume (tarefa #357, ADR006); a do rascunho no painel é anterior e precisa ser trocada |
+| Capa | `codigos-fontes/capa/volume-28/capa.jpg`, no desenho comum das sagas, com a coleção, a saga e o número do volume (tarefa #357, ADR006); a do rascunho no painel é anterior e precisa ser trocada |
 | Arquivo | EPUB gerado por `quarto render --to epub` |
 
-Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 39 caracteres. O título do `_quarto.yml` ("A História do .NET: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
+Título e subtítulo são os da capa ("A História do .NET" e "Do Windows ao código aberto"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 45 caracteres, sem contar o separador. O título do `_quarto.yml` ("A História do .NET: do Windows ao código aberto") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
 
 ## Descrição da página
 
@@ -76,7 +76,7 @@ Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
 | Relação do livro com a série | Conteúdo principal |
 | Número do livro | 28 |
 
-Descrição da série (1576 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325), com o primeiro parágrafo reescrito em 27/12/2026 para a saga nova, também aprovado pelo Daniel (tarefa #340).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+Descrição da série (1582 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325), com o primeiro parágrafo reescrito em 27/12/2026 para a saga nova, também aprovado pelo Daniel (tarefa #340), e o subtítulo do volume trocado em 30/12/2026 (tarefa #357).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
 
 > Histórias dos Ambientes de Execução é uma saga que conta de onde vêm os ambientes de execução, as camadas de software que executam os programas e os ligam ao sistema operacional. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >
@@ -88,7 +88,7 @@ Descrição da série (1576 caracteres; o painel mostra o limite de 4.000). **Te
 >
 > Os volumes
 >
-> Volume 28: A História do .NET, da Origem ao Presente. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
+> Volume 28: A História do .NET, do Windows ao código aberto. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
 >
 > Para quem é
 >
@@ -126,7 +126,7 @@ Podem ser trocadas depois da publicação.
 | --- | --- |
 | Texto | Criado com uma ferramenta de IA sob a direção do autor, e declarado como gerado por IA; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
 | Figuras e imagens no miolo | Diagramas e gráficos próprios em `codigos-fontes/figuras/` (28 figuras em 16 capítulos), desenhados em SVG, sem fotografia nem imagem de terceiros, criados com uma ferramenta de IA sob a direção do autor e declarados como gerados por IA |
-| Capa | Criada a partir do modelo das sagas em SVG (ADR006), com uma gravura feita num gerador de imagens a partir de um pedido próprio, guardado com a semente e o gerador em `codigos-fontes/capa/volume-28/gravura.md`; sem fotografia nem logotipo de terceiros e sem o logotipo do .NET. **A conferir com a gravura escolhida:** se a licença do gerador permite o uso comercial |
+| Capa | Capa e contracapa criadas a partir dos modelos das sagas em SVG (ADR006), com um desenho próprio, também em SVG (`codigos-fontes/capa/volume-28/desenho.svg`); sem fotografia, ilustração nem logotipo de terceiros e sem o logotipo do .NET |
 | Fontes da capa | Source Serif 4 (e Inter e JetBrains Mono, só nas capas alternativas), licença SIL OFL 1.1, que permite o uso comercial; os arquivos de licença estão em `codigos-fontes/capa/fontes/` |
 | Citações literais | 317 trechos entre aspas, nenhum com mais de 19 palavras; os mais longos trazem a referência (por exemplo `[@msl-novidades-framework]`) |
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`; não copia trechos de terceiros |
@@ -165,7 +165,7 @@ Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o
 | --- | --- |
 | Conversão da KDP | Converteu o EPUB sem erro (informado pelo Daniel em 19/12/2026) |
 | Tamanho depois da conversão | Informado como adequado pelo Daniel, sem o valor anotado; o de 17/12/2026 era 3,22 MB |
-| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) não chegou a ser enviada: enviar ao rascunho o `capa.jpg` do desenho vintage (tarefa #357, ADR006) e conferir a miniatura antes da #188 |
+| Prévia e capa | Conferidas no painel em 19/12/2026, sem problema, com a capa anterior (degradê índigo com a linha do tempo). A capa de código real (20/12/2026, ADR003) não chegou a ser enviada: enviar ao rascunho o `capa.jpg` do desenho comum das sagas (tarefa #357, ADR006) e conferir a miniatura antes da #188 |
 | Metadados, descrição, palavras-chave, categorias, preço, KDP Select, DRM e declaração de IA | Conferidos contra este documento, sem diferença |
 | Envio para revisão | Não enviado; o livro segue como rascunho |
 
@@ -192,7 +192,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 **Antes de abrir o painel**
 
-1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, e em 19/12/2026, 4,7 MB (4.722.491 bytes). O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
+1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, em 19/12/2026, 4,7 MB (4.722.491 bytes), e com a contracapa, em 30/12/2026, 5,1 MB (5.098.396 bytes); os 3,22 MB depois da conversão são de antes dela. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
 3. Terminar a leitura final do livro (#85).
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
@@ -200,7 +200,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 **No painel (Kindle eBook)**
 
 1. Criar a série (seção "Série"), se ainda não existir, e trocar para ela o rascunho que ainda está na série antiga. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 28), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
-2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem: ao enviar a do desenho vintage, acrescentar na resposta das imagens o gerador da gravura, que está no `gravura.md`.
+2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem; a do ADR006 foi feita com a mesma ferramenta, e as respostas não mudam.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-28/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
@@ -230,7 +230,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e figuras do miolo (diagramas e gráficos) como gerados por IA, porque o texto, a capa e as figuras foram criados com uma ferramenta de IA. **Respostas dadas no painel (17/12/2026):** usou IA, sim; textos, "Algumas seções, com edição extensa", ferramenta Claude; imagens, "Muitas imagens geradas por IA, com pouca ou nenhuma edição", ferramenta Claude; traduções, nenhuma |
 | DRM | **Decidido (17/12/2026): com DRM** (gestão de direitos digitais), para proteger as vendas do e-book; a escolha é feita no painel ao enviar o arquivo, e o Daniel confere na tela se ela pode ser desfeita depois da publicação, porque a regra da KDP não foi lida |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
-| Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
+| Título e subtítulo | **Decidido (30/12/2026, tarefa #357, ADR006):** "A História do .NET" e "Do Windows ao código aberto". O título é de 16/12/2026; o subtítulo é de 30/12/2026 e substitui "da Origem ao Presente", que também era de 16/12/2026. **Trocar o subtítulo no rascunho antes de enviar:** ele não muda depois da publicação |
 | Livro do C# | **Decidido (22/12/2026):** *A História do C#* sai primeiro, e os textos o citam sem dizer se já foi publicado. Desde 23/12/2026 ele é de outra saga e é citado pelo título (tarefa #325) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
 | Série | **Decidido (27/12/2026, tarefa #340, ADR005):** "Histórias dos Ambientes de Execução", ordenada, este livro como conteúdo principal, número 28 (definido em 28/12/2026, tarefa #327); substitui a decisão de 23/12/2026 (ADR004). **O rascunho de 18/12/2026 no painel ainda está numa série antiga:** trocar a série antes de enviar |
@@ -238,8 +238,9 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.4.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
 | Capa no EPUB | **Decidido (17/12/2026, tarefa #173):** o EPUB sai sem a capa dentro (`epub-cover-image` fora do `_quarto.yml`), porque a KDP não converte o arquivo com ela e converte o mesmo arquivo sem ela; a capa do e-book é o `capa.jpg` enviado à parte no painel. **Só o EPUB sem capa vai à KDP.** Para ler com a capa, o comando `quarto render --to epub -M epub-cover-image:capa/volume-28/capa.jpg --output-dir _book/com-capa` (tarefas #253 e #255) gera um segundo EPUB, com o mesmo nome do primeiro e só a pasta `_book/com-capa/` para distingui-lo: ele é só para leitura e nunca é enviado ao painel. Na release (e no CI de cada PR), a entrada `capa-do-epub` do modelo central (v2.13.0; tarefa #262) gera esse EPUB com `-com-capa` antes de `.epub` e o anexa ao lado do EPUB da KDP, que não muda: ao baixar da release, enviar o arquivo sem `-com-capa` no nome. No CI de um PR o arquivo fica só no artefato `livro`, e nenhuma release o recebe. Isolado enviando ao painel o EPUB de cada commit: o de `d1c7a42` (sem capa) converte, o de `1befc0d` (com capa) e todos os seguintes falham |
-| Capa no PDF | **Decidido (20/12/2026, tarefa #241):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre a cor da coleção, `#43256b`, desde a tarefa #357; o `include-before-body` do Quarto a poria depois da folha de rosto). O A5 é mais largo que a capa, e por isso sobram faixas de cerca de 8 mm em cada lateral, na cor da coleção; ajustar pela largura cortaria o texto do topo e do rodapé. O PDF é só o anexo do release: a capa da KDP continua sendo o `capa.jpg` enviado à parte, e o EPUB segue sem a capa dentro. O PDF fica com uma página a mais que antes, e as demais são iguais, com a mesma numeração |
-| Desenho da capa | **Decidido (30/12/2026, tarefa #357, ADR006):** a capa passa ao desenho vintage das sagas, do repositório central: o alto na cor da coleção "O sistema e as linguagens", a gravura do livro no meio e a saga, o autor e o número do volume ("VOL. 28") embaixo. Substitui a capa de código real, que ficou guardada nas alternativas. O rascunho no painel ainda tem a capa antiga: **enviar o `capa.jpg`** depois de a gravura ser aprovada |
+| Capa no PDF | **Decidido (20/12/2026, tarefa #241):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre a cor da coleção, `#43256b`, desde a tarefa #357; o `include-before-body` do Quarto a poria depois da folha de rosto). O A5 é mais largo que a capa, e por isso sobram faixas de cerca de 8 mm em cada lateral, na cor da coleção; ajustar pela largura cortaria o texto do topo e do rodapé. O PDF é só o anexo do release: a capa da KDP continua sendo o `capa.jpg` enviado à parte, e o EPUB segue sem a capa dentro. A capa acrescentou uma página ao PDF, e a contracapa (tarefa #357), outra; as demais são iguais, com a mesma numeração |
+| Desenho da capa | **Decidido (30/12/2026, tarefa #357, ADR006):** a capa passa ao desenho comum das sagas, do repositório central: o fundo na cor da coleção "O sistema e as linguagens", o título, o subtítulo, o selo com o número do volume, o desenho do livro (um gabinete ligado por cabos a três máquinas), a saga e o autor. Substitui a capa de código real, que ficou guardada nas alternativas. O rascunho no painel ainda tem a capa antiga: **enviar o `capa.jpg`** |
+| Contracapa | **Decidido (30/12/2026, tarefa #357, ADR006):** o PDF e o EPUB, inclusive o que vai à KDP, terminam com a contracapa em página inteira. Por isso o EPUB gerado antes dessa tarefa não serve mais para o envio: gerar de novo e conferir no Kindle Previewer |
 | Número do volume | **Decidido (28/12/2026, tarefa #327, ADR005):** 28 na saga "Histórias dos Ambientes de Execução", o lugar do .NET na ordem cronológica da lista do repositório central; o número é fixo e não muda mesmo que a lista mude. O leitor vê na loja o volume 28 sem os 27 anteriores, o que o Daniel aceitou ao aprovar o número |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |

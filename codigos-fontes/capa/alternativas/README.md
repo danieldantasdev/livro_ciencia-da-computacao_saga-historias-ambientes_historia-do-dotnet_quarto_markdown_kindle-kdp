@@ -1,6 +1,6 @@
 # Capas alternativas do volume 28
 
-Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida foi a **A, código real**, na versão em índigo e lilás (**A3**), que foi a capa deste livro (ADR003) até 30/12/2026, quando ele passou ao desenho vintage das sagas (ADR006). As outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A última versão da capa de código real, com a coleção, a saga nova e o número do volume, é a **E**. As prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como a E. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px. Menos a E, todas são anteriores à faixa da coleção e à saga nova, e não estão prontas para uso.
+Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida foi a **A, código real**, na versão em índigo e lilás (**A3**), que foi a capa deste livro (ADR003) até 30/12/2026, quando ele passou ao desenho comum das sagas (ADR006). As outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A última versão da capa de código real, com a coleção, a saga nova e o número do volume, é a **E**. As prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como a E. Todas têm o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé), 1600 x 2560 px e o subtítulo antigo, "da Origem ao Presente". Nenhuma está pronta para uso: na E falta trocar o subtítulo, e as outras são também anteriores à faixa da coleção e à saga nova.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ O script exige macOS (`qlmanage` e `sips`). A `c-gravura.svg` leva a gravura emb
 
 ## Para trocar a capa em uso
 
-Adotar uma alternativa é deixar o desenho comum das sagas, e pede uma tarefa própria e um ADR que substitua o [ADR006](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-vintage-das-sagas.md). O arquivo dela já é um SVG completo: o JPEG que o `gerar-capa.sh` faz a partir dele tem o tamanho que a KDP pede. Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem logotipo de terceiros" da tabela de decisões da KDP.
+Adotar uma alternativa é deixar o desenho comum das sagas, e pede uma tarefa própria e um ADR que substitua o [ADR006](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-comum-das-sagas.md). Antes, trocar no SVG o subtítulo pelo que vale desde 30/12/2026, "Do Windows ao código aberto", porque a KDP exige que a capa e os metadados coincidam. O arquivo dela já é um SVG completo: o JPEG que o `gerar-capa.sh` faz a partir dele tem o tamanho que a KDP pede. Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem logotipo de terceiros" da tabela de decisões da KDP.
 
 ## O trecho de CIL
 

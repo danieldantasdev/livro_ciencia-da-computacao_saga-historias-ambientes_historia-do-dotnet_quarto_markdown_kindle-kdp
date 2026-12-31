@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Contracapa: o PDF e o EPUB passam a terminar com ela em página inteira, com uma chamada e dois parágrafos sobre o livro (ADR006, tarefa #357).
 - Página "A coleção deste livro", depois do prefácio, com a coleção, a saga, o volume e as sagas da coleção (tarefa #351).
 - Glossário: o apêndice C ganha os verbetes "modelo de aplicação", "solicitação de mudança" e "tipo de valor", que a leitura do livro inteiro fixou, e passa a ter 82 termos (tarefa #331).
 - Plano das figuras em `documentacoes/plano-das-figuras.md`: capítulo a capítulo, o arquivo, o tipo, o que a figura mostra e as fontes, escrito depois do desenho (tarefa #328).
@@ -25,7 +26,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- A capa passa ao desenho vintage comum a todos os livros das sagas (ADR006): o alto na cor da coleção "O sistema e as linguagens", uma gravura própria do livro no meio e, embaixo, a saga "Histórias dos Ambientes de Execução", o autor e o número do volume. O `gerar-capa.sh` e o modelo são os da versão 2.45.0 do repositório central, o PDF abre com a capa sobre a cor da coleção, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
+- A capa passa ao desenho comum a todos os livros das sagas (ADR006): o fundo na cor da coleção "O sistema e as linguagens", o selo com o número do volume e um desenho próprio, um gabinete ligado por cabos a três máquinas. O `gerar-capa.sh`, os modelos e o `ajustar-epub.sh` são os da versão 2.46.0 do repositório central, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
+- O subtítulo do livro passa de "da Origem ao Presente" para "Do Windows ao código aberto", na capa, no título do livro e na ficha da KDP (tarefa #357).
 - O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo e do apêndice C (tarefa #355).
 - O livro passa da saga "Histórias das Plataformas e Frameworks" para a saga "Histórias dos Ambientes de Execução", da lista nova do repositório central (ADR005): texto, metadados e documento de publicação (tarefa #340).
 - Repositório: o nome passa a `livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp`, com redirecionamento do endereço antigo pelo GitHub, e a descrição passa a trazer a coleção "O sistema e as linguagens" (tarefa #340, ADR005).
