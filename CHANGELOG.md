@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Corrigido
+
+- A contracapa do EPUB deixa de ter a margem branca em volta no Kindle E-reader: a imagem anula as margens de leitura e passa a ter 1920 x 2560 px, com o fundo estendido dos lados. No Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo (tarefa #359).
+
 ### Adicionado
 
 - Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).

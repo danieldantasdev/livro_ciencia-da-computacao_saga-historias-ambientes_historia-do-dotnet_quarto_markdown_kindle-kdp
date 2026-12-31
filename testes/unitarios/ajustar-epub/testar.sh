@@ -233,6 +233,7 @@ confere "$(do_livro content.opf | grep -B 1 '</spine>' | head -n 1)" '    <itemr
 confere "$(do_livro content.opf | grep -c '^    <item id="contracapa_xhtml" href="text/contracapa.xhtml" media-type="application/xhtml+xml" />$')$(do_livro content.opf | grep -c '^    <item id="contracapa_imagem" href="media/contracapa.jpg" media-type="image/jpeg" />$')" 11 "contracapa: a página e a imagem estão no manifesto"
 confere "$(do_livro media/contracapa.jpg)" imagem "contracapa: a imagem entra no pacote"
 confere "$(do_livro text/contracapa.xhtml | grep -c '<img src="../media/contracapa.jpg" alt="Contracapa: Uma linguagem. C &amp; &lt;C++&gt;. Fim." />')" 1 "contracapa: o texto alternativo é o texto dela, só o dela"
+confere "$(do_livro text/contracapa.xhtml | grep -c 'img { [^}]*; -amzn-page-align: all; }')" 1 "contracapa: a imagem anula as margens do Kindle"
 confere "$(do_livro nav.xhtml | grep -c contracapa)" 0 "contracapa: fica fora do índice"
 antes=$(do_livro content.opf)
 roda_livro
