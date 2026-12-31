@@ -10,7 +10,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).
 - Contracapa: o PDF e o EPUB passam a terminar com ela em página inteira, com uma chamada e dois parágrafos sobre o livro (ADR006, tarefa #357).
-- Página "A coleção deste livro", depois do prefácio, com a coleção, a saga, o volume e as sagas da coleção (tarefa #351).
+- Página "A coleção deste livro", depois do prefácio, com o número e o nome da coleção, da saga e do volume, os mesmos da capa, e as sagas da coleção (tarefas #351 e #361).
 - Glossário: o apêndice C ganha os verbetes "modelo de aplicação", "solicitação de mudança" e "tipo de valor", que a leitura do livro inteiro fixou, e passa a ter 82 termos (tarefa #331).
 - Plano das figuras em `documentacoes/plano-das-figuras.md`: capítulo a capítulo, o arquivo, o tipo, o que a figura mostra e as fontes, escrito depois do desenho (tarefa #328).
 - Leitura: a referência a capítulo, seção, apêndice, figura e tabela passa a ser clicável inteira (a palavra e o número), e não só no número; numa lista, como "capítulos 2 e 3", a palavra vai com o primeiro (tarefa #309).
