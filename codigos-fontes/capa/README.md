@@ -1,6 +1,6 @@
 # Capa e identidade visual dos livros
 
-A capa e a contracapa de cada volume são SVG gerados a partir de modelos comuns, exportados em JPEG de 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026). O desenho é comum a todos os livros das sagas: o fundo na cor da coleção, o título grande, o selo com o número do volume e um desenho próprio do livro. A decisão está no [ADR006](../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-comum-das-sagas.md), e o passo a passo completo, com a tabela das cores, a dos tamanhos de letra e as regras do desenho, na seção "Capa" de `documentacoes/livros/README.md` do repositório central.
+A capa e a contracapa de cada volume são SVG gerados a partir de modelos comuns, exportados em JPEG: a capa com 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026) e a contracapa com 1920 x 2560 px, a proporção da tela do Kindle E-reader, com o fundo estendido dos lados. O desenho é comum a todos os livros das sagas: o fundo na cor da coleção, o título grande, o selo com o número do volume e um desenho próprio do livro. A decisão está no [ADR006](../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-comum-das-sagas.md), e o passo a passo completo, com a tabela das cores, a dos tamanhos de letra e as regras do desenho, na seção "Capa" de `documentacoes/livros/README.md` do repositório central.
 
 ## Pastas
 
@@ -39,9 +39,9 @@ A cor da coleção é igual em todos os livros dela e só muda no repositório c
 
 ## Capa e contracapa no PDF e no EPUB
 
-O PDF abre com a capa e termina com a contracapa, as duas em página inteira. Os caminhos `capa/volume-28/capa.jpg` e `capa/volume-28/contracapa.jpg` estão no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda os dois. Como o A5 é mais largo que a capa, a cor da coleção cobre as sobras dos lados: se o `FUNDO` do `dados.env` mudar, a cor `fundocapa` do mesmo bloco muda junto.
+O PDF abre com a capa e termina com a contracapa, as duas em página inteira. Os caminhos `capa/volume-28/capa.jpg` e `capa/volume-28/contracapa.jpg` estão no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda os dois. Como o A5 é mais largo que a capa, a cor da coleção cobre as sobras dos lados: se o `FUNDO` do `dados.env` mudar, a cor `fundocapa` do mesmo bloco muda junto. A contracapa, ao contrário, é mais larga que o A5, e o PDF corta perto de 5 mm do fundo dela de cada lado.
 
-O EPUB também termina com a contracapa: a chave `contracapa` do `_quarto.yml` diz onde está a imagem, e o `templates/ajustar-epub.sh` a põe na última página, fora do índice, com o texto dela como texto alternativo.
+O EPUB também termina com a contracapa: a chave `contracapa` do `_quarto.yml` diz onde está a imagem, e o `templates/ajustar-epub.sh` a põe na última página, fora do índice, com o texto dela como texto alternativo. A imagem anula as margens de leitura do Kindle (`-amzn-page-align: all`) e enche a tela do E-reader; no Tablet e no Phone, de tela mais comprida, sobra uma faixa branca embaixo.
 
 Sem o arquivo, o livro sai sem a capa ou sem a contracapa, e um caminho errado não dá aviso: abra os dois e confira a primeira e a última página.
 
