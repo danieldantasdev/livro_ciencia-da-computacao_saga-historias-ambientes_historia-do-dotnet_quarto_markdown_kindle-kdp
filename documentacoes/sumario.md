@@ -22,7 +22,8 @@ Estimativa total: 440 páginas de capítulos (a estimativa original de ~480 pág
 | v1.1.0 · Verificação de links | Verificação semanal dos links do `referencias.bib` | julho de 2027 | |
 | v1.2.0 · Alinhamento com o C# | Conferências automáticas dos textos e regras do núcleo da saga | agosto de 2027 | |
 | v1.3.0 · Rascunho na KDP | Rascunho completo no painel da KDP | setembro de 2027 | |
-| v1.4.0 · Publicação em produção | Publicação do livro na Amazon KDP | setembro de 2027 | |
+| v1.4.0 · Leitura final | Leitura final do livro e a versão com o EPUB e o PDF | dezembro de 2026 | |
+| v1.5.0 · Publicação em produção | Publicação do livro na Amazon KDP | dezembro de 2027 | |
 
 ## Parte I: Antes do .NET (~60 páginas)
 

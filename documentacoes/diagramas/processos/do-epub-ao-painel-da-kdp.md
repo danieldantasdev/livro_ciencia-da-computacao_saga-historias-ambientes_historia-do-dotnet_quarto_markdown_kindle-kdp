@@ -25,7 +25,7 @@ flowchart TD
         previa["Prévia no visualizador do painel"]
         preco["Loja principal Amazon.com.br<br/>KDP Select, royalty de 70% e R$ 31,99"]
         rascunho["Salva como rascunho<br/>fim da v1.3.0"]
-        revisao["Envia para revisão<br/>v1.4.0, tarefa #188"]
+        revisao["Envia para revisão<br/>v1.5.0, tarefa #188"]
         noar(["Página no ar<br/>anota o link e o ASIN"])
     end
 
@@ -43,4 +43,4 @@ flowchart TD
     revisao --> noar
 ```
 
-**Legenda:** losango é decisão. Todo passo das raias "Daniel" e "Painel da KDP" é manual: nada no repositório envia o livro à KDP, e é o `publicar.yml` que gera o EPUB e o PDF do release (em `processos/da-tarefa-ao-release.md`). Os valores a colar em cada passo estão nas seções de `documentacoes/publicacao-kdp.md`. A ordem dos campos no painel segue o roteiro, mas ela não foi verificada na tela. A v1.3.0 termina no rascunho, sem enviar para revisão; os dois últimos passos são da v1.4.0 (tarefa #188) e, em dezembro de 2026, ainda não aconteceram. O PDF não vai ao painel.
+**Legenda:** losango é decisão. Todo passo das raias "Daniel" e "Painel da KDP" é manual: nada no repositório envia o livro à KDP, e é o `publicar.yml` que gera o EPUB e o PDF do release (em `processos/da-tarefa-ao-release.md`). Os valores a colar em cada passo estão nas seções de `documentacoes/publicacao-kdp.md`. A ordem dos campos no painel segue o roteiro, mas ela não foi verificada na tela. A v1.3.0 termina no rascunho, sem enviar para revisão; os dois últimos passos são da v1.5.0 (tarefa #188) e, em dezembro de 2026, ainda não aconteceram. O PDF não vai ao painel.

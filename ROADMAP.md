@@ -4,11 +4,11 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v1.4.0 · Publicação em produção (setembro de 2027): validações finais do rascunho e publicação em produção na Amazon KDP, depois da publicação de *A História do C#*.
+- v1.4.0 · Leitura final (dezembro de 2026): leitura final do livro pelo autor e os consertos que ela pedir, com tag, release, EPUB e PDF, sem enviar à Amazon KDP.
 
 ## Próximo
 
-- Nada planejado além da v1.4.0.
+- v1.5.0 · Publicação em produção (dezembro de 2027): validações finais do rascunho e publicação em produção na Amazon KDP, depois da publicação de *A História do C#*.
 
 ## Fora do escopo
 
