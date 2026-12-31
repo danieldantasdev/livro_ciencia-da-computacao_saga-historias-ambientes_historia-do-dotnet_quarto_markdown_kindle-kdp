@@ -20,9 +20,9 @@ flowchart TD
         integracao["testes/integracoes/, em xUnit"]
         exemplos["codigos-fontes/codigo/<br/>18 pastas de projetos .NET"]
         semteste["testes/exemplos-sem-teste.txt<br/>o exemplo do capítulo 18, com o motivo"]
-        unitarios["testes/unitarios/<br/>um testar.sh por script"]
+        unitarios["testes/unitarios/<br/>um testar.sh por assunto"]
         listas["codigos-fontes/scripts/<br/>listas lidas pelas conferências"]
-        outros["Outros scripts<br/>ajuste do EPUB, filtro, capa e desenho dos diagramas"]
+        outros["O que o livro guarda<br/>ajuste do EPUB, filtro, capa, desenho dos diagramas,<br/>página da coleção e partes do PDF"]
         texto["Texto, referencias.bib<br/>e documentos"]
     end
 
@@ -42,4 +42,4 @@ flowchart TD
     class modelo,regras,conferencias fora
 ```
 
-**Legenda:** as caixas cinzas são do repositório central, e as demais são deste livro. O job `termos` roda o teste do filtro `referencia-inteira.lua`, que precisa do Quarto. As dez conferências vêm do central, rodam no job de conferências do modelo e leem também as listas do livro; os testes unitários conferem os scripts que o livro guarda. O job `testes` chama o modelo com os SDKs do .NET 8 e 10; o job de diagramas renderiza os arquivos de `documentacoes/diagramas/` com o `mmdc`. A regra 7 só roda com `REGRAS_OPCIONAIS=1`, e este livro não a liga; a 9 (cópia do `gerar-capa.sh`) roda com `regra-capa: true`, ligada aqui. O `testes/arquiteturas/` do livro está vazio, porque as regras vêm todas do central. A regra 4 confere que todo exemplo de `codigo/` tem teste ou está em `exemplos-sem-teste.txt`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT. A ordem das chamadas da integração está em `sequencias/job-de-integracao-no-ci.md`.
+**Legenda:** as caixas cinzas são do repositório central, e as demais são deste livro. O job `termos` roda o teste do filtro `referencia-inteira.lua`, que precisa do Quarto. As dez conferências vêm do central, rodam no job de conferências do modelo e leem também as listas do livro; os testes unitários conferem os scripts que o livro guarda, a página da coleção e o ajuste das partes do PDF no `_quarto.yml`. O job `testes` chama o modelo com os SDKs do .NET 8 e 10; o job de diagramas renderiza os arquivos de `documentacoes/diagramas/` com o `mmdc`. A regra 7 só roda com `REGRAS_OPCIONAIS=1`, e este livro não a liga; a 9 (cópia do `gerar-capa.sh`) roda com `regra-capa: true`, ligada aqui. O `testes/arquiteturas/` do livro está vazio, porque as regras vêm todas do central. A regra 4 confere que todo exemplo de `codigo/` tem teste ou está em `exemplos-sem-teste.txt`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT. A ordem das chamadas da integração está em `sequencias/job-de-integracao-no-ci.md`.
