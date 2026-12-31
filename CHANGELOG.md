@@ -27,6 +27,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Planejamento: a v1.4.0 passa a ser a "Leitura final", com tag, release, EPUB e PDF sem enviar à Amazon KDP, e a publicação em produção passa para a v1.5.0, em dezembro de 2027 (tarefa #363).
 - A capa passa ao desenho comum a todos os livros das sagas (ADR006): o fundo na cor da coleção "O sistema e as linguagens", o selo com o número do volume e um desenho próprio, um gabinete ligado por cabos a três máquinas. O `gerar-capa.sh`, os modelos e o `ajustar-epub.sh` são os da versão 2.47.0 do repositório central, e a capa de código real, com a coleção, a saga e o número (tarefas #343 e #327), fica guardada como a alternativa `e-codigo-real-com-colecao` (tarefa #357).
 - O livro passa a se chamar "A História do .NET", com o subtítulo "Do Windows ao código aberto" no lugar de "da Origem ao Presente", na capa, na folha de rosto e na ficha da KDP; o subtítulo longo, "Origens, versões, decisões de design, ecossistema e pessoas", sai do livro, e os arquivos passam a se chamar `A-História-do-.NET` (tarefa #357).
 - O livro passa a trazer o número do volume, 28, no texto, na página da coleção, nos metadados e na capa; o livro do C# passa a ser citado como volume 94 (tarefa #327), com o nome da saga dele na primeira menção de cada capítulo e do apêndice C (tarefa #355).

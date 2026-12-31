@@ -1,6 +1,6 @@
 # Publicação na Amazon KDP
 
-Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #28 já salvou o primeiro rascunho) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a publicação em produção é a tarefa #188, na versão 1.4.0. As regras abaixo foram lidas nas páginas de ajuda da KDP em 16/12/2026; antes de enviar, conferir de novo no painel, porque a KDP muda as regras.
+Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #28 já salvou o primeiro rascunho) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a publicação em produção é a tarefa #188, na versão 1.5.0. As regras abaixo foram lidas nas páginas de ajuda da KDP em 16/12/2026; antes de enviar, conferir de novo no painel, porque a KDP muda as regras.
 
 ## Regras vigentes lidas
 
@@ -133,7 +133,7 @@ Podem ser trocadas depois da publicação.
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
 | Declaração de IA | Texto, capa e figuras do miolo (diagramas e gráficos) declarados como gerados por IA (decisão de 16/12/2026, que cobre os diagramas; os gráficos foram incluídos em 17/12/2026; as respostas dadas no painel estão na tabela de decisões) |
 
-Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
+Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes. A #85 previa cobrir as duas e foi fechada sem a leitura; a leitura final (#364) não as lista.
 
 ## Página do autor
 
@@ -194,7 +194,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, em 19/12/2026, 4,7 MB (4.722.491 bytes), e com a contracapa, em 30/12/2026, 5,1 MB; os 3,22 MB depois da conversão são de antes dela. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
-3. Terminar a leitura final do livro (#85).
+3. Terminar a leitura final do livro (#364).
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
 
 **No painel (Kindle eBook)**
@@ -211,11 +211,11 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
 2. Abrir o PR que fecha a #217 (`Closes #217`; a #28 já foi fechada e a branch nasce de `gh issue develop`). Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão na branch com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`; ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`, o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.3.0 não significa livro à venda.
 
-**Depois da publicação (v1.4.0, tarefa #188)**
+**Depois da publicação (v1.5.0, tarefa #188)**
 
 1. Conferir a página no ar e anotar o link e o ASIN.
 2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #188, para não precisar de outro depois do merge.
-3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.4.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
+3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
 4. Seguir o [plano de lançamento](plano-de-lancamento.md): LinkedIn, Medium e GitHub.
 
 ## Decisões do Daniel
@@ -236,12 +236,12 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Série | **Decidido (27/12/2026, tarefa #340, ADR005):** "Histórias dos Ambientes de Execução", ordenada, este livro como conteúdo principal, número 28 (definido em 28/12/2026, tarefa #327); substitui a decisão de 23/12/2026 (ADR004). **O rascunho de 18/12/2026 no painel ainda está numa série antiga:** trocar a série antes de enviar |
 | Texto da página do autor | **Decidido (23/12/2026):** texto abaixo, aprovado pelo Daniel (tarefa #321; substitui a decisão de 16/12/2026) |
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
-| Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.4.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
+| Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.5.0 · Publicação em produção` (era a v1.4.0 até 31/12/2026, quando a v1.4.0 passou a ser a "Leitura final", tarefa #363). O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
 | Capa no EPUB | **Decidido (17/12/2026, tarefa #173):** o EPUB sai sem a capa dentro (`epub-cover-image` fora do `_quarto.yml`), porque a KDP não converte o arquivo com ela e converte o mesmo arquivo sem ela; a capa do e-book é o `capa.jpg` enviado à parte no painel. **Só o EPUB sem capa vai à KDP.** Para ler com a capa, o comando `quarto render --to epub -M epub-cover-image:capa/volume-28/capa.jpg --output-dir _book/com-capa` (tarefas #253 e #255) gera um segundo EPUB, com o mesmo nome do primeiro e só a pasta `_book/com-capa/` para distingui-lo: ele é só para leitura e nunca é enviado ao painel. Na release (e no CI de cada PR), a entrada `capa-do-epub` do modelo central (v2.13.0; tarefa #262) gera esse EPUB com `-com-capa` antes de `.epub` e o anexa ao lado do EPUB da KDP, que não muda: ao baixar da release, enviar o arquivo sem `-com-capa` no nome. No CI de um PR o arquivo fica só no artefato `livro`, e nenhuma release o recebe. Isolado enviando ao painel o EPUB de cada commit: o de `d1c7a42` (sem capa) converte, o de `1befc0d` (com capa) e todos os seguintes falham |
 | Capa no PDF | **Decidido (20/12/2026, tarefa #241):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre a cor da coleção, `#43256b`, desde a tarefa #357; o `include-before-body` do Quarto a poria depois da folha de rosto). O A5 é mais largo que a capa, e por isso sobram faixas de cerca de 8 mm em cada lateral, na cor da coleção; ajustar pela largura cortaria o texto do topo e do rodapé. O PDF é só o anexo do release: a capa da KDP continua sendo o `capa.jpg` enviado à parte, e o EPUB segue sem a capa dentro. A capa acrescentou uma página ao PDF, e a contracapa (tarefa #357), outra; as demais são iguais, com a mesma numeração |
 | Desenho da capa | **Decidido (30/12/2026, tarefa #357, ADR006):** a capa passa ao desenho comum das sagas, do repositório central: o fundo na cor da coleção "O sistema e as linguagens", o título, o subtítulo, o selo com o número do volume, o desenho do livro (um gabinete ligado por cabos a três máquinas), a saga e o autor. Substitui a capa de código real, que ficou guardada nas alternativas. O rascunho no painel ainda tem a capa antiga: **enviar o `capa.jpg`** |
 | Contracapa | **Decidido (30/12/2026, tarefa #357, ADR006):** o PDF e o EPUB, inclusive o que vai à KDP, terminam com a contracapa em página inteira. Por isso o EPUB gerado antes dessa tarefa não serve mais para o envio: gerar de novo e conferir no Kindle Previewer. Desde a tarefa #359 (31/12/2026), a imagem tem 1920 x 2560 px e anula as margens de leitura do Kindle: enche a tela do E-reader e, no Tablet e no Phone, deixa uma faixa branca embaixo, aceita pelo Daniel |
 | Capa do livro impresso | **Peças geradas em 30/12/2026 (tarefa #357), a pedido do Daniel:** A5, papel creme, 410 páginas, com lombada de 1,03 polegada. O arquivo para o painel é `codigos-fontes/capa/volume-28/impressa-aberta.pdf`, e o retângulo branco fica vazio, porque é a KDP que põe o código de barras nele. O `impressa-aberta-linhas.jpg` é só para conferir e nunca vai ao painel. O A5 só está na lista de tamanhos do site do Japão; nos outros, entra como [tamanho personalizado](https://kdp.amazon.com/en_US/help/topic/G201834180), segundo o repositório central. Antes de enviar: conferir as medidas na ajuda da KDP e gerar as peças de novo se o miolo mudar de número de páginas. O PDF do miolo impresso, sem a capa e a contracapa dentro, ainda não existe |
 | Número do volume | **Decidido (28/12/2026, tarefa #327, ADR005):** 28 na saga "Histórias dos Ambientes de Execução", o lugar do .NET na ordem cronológica da lista do repositório central; o número é fixo e não muda mesmo que a lista mude. O leitor vê na loja o volume 28 sem os 27 anteriores, o que o Daniel aceitou ao aprovar o número |
-| Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
+| Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#364; era a #85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |

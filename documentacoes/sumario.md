@@ -1,6 +1,6 @@
 # Sumário
 
-Sumário aprovado pelo Daniel em 14/12/2026 e atualizado em 25/12/2026, depois da leitura do livro inteiro (tarefa #331): o título, os objetivos e os tópicos de cada capítulo são os que o texto entrega (os tópicos são os títulos das seções), e as marcas de conferência pendente dos objetivos e dos tópicos saíram, porque as datas, as versões e os nomes foram conferidos em fonte na escrita. As datas de escrita e as estimativas de páginas são as do plano original. A divisão com *A História do C#* é: aquele livro trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que aquele livro já cobre, com remissão.
+Sumário aprovado pelo Daniel em 14/12/2026 e atualizado em 25/12/2026, depois da leitura do livro inteiro (tarefa #331): o título, os objetivos e os tópicos de cada capítulo são os que o texto entrega (os tópicos são os títulos das seções), e as marcas de conferência pendente dos objetivos e dos tópicos saíram, porque as datas, as versões e os nomes foram conferidos em fonte na escrita. As datas de escrita e as estimativas de páginas são as do plano original, menos as da v1.4.0 e da v1.5.0, definidas em 31/12/2026. A divisão com *A História do C#* é: aquele livro trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que aquele livro já cobre, com remissão.
 
 Padrão por capítulo: objetivos, conteúdo, exemplos, resumo, exercícios. O livro traz linha do tempo e quadro de versões. Código só onde ajuda, testado, com a versão indicada.
 
@@ -22,7 +22,8 @@ Estimativa total: 440 páginas de capítulos (a estimativa original de ~480 pág
 | v1.1.0 · Verificação de links | Verificação semanal dos links do `referencias.bib` | julho de 2027 | |
 | v1.2.0 · Alinhamento com o C# | Conferências automáticas dos textos e regras do núcleo da saga | agosto de 2027 | |
 | v1.3.0 · Rascunho na KDP | Rascunho completo no painel da KDP | setembro de 2027 | |
-| v1.4.0 · Publicação em produção | Publicação do livro na Amazon KDP | setembro de 2027 | |
+| v1.4.0 · Leitura final | Leitura final do livro e a versão com o EPUB e o PDF | dezembro de 2026 | |
+| v1.5.0 · Publicação em produção | Publicação do livro na Amazon KDP | dezembro de 2027 | |
 
 ## Parte I: Antes do .NET (~60 páginas)
 

@@ -6,7 +6,7 @@ Rascunho da tarefa #28. Cada item diz quem faz e o que depende de decisão do Da
 
 | Passo | Quem | Depende de |
 | --- | --- | --- |
-| Leitura final do livro e do Kindle Previewer | Daniel | #85 |
+| Leitura final do livro e do Kindle Previewer | Daniel | #364 (v1.4.0); era a #85 |
 | Preencher o painel: metadados, descrição, palavras-chave, categorias e preço | Daniel, com os textos de [publicacao-kdp.md](publicacao-kdp.md) | Palavras-chave e categorias já decididas no painel (17/12/2026) |
 | Marcar a declaração de IA (texto, capa e figuras), a inscrição no KDP Select e o DRM | Daniel | Decididos em 16/12/2026 (DRM em 17/12/2026) |
 | Conferir a prévia no painel e enviar para revisão | Daniel | Livro lido e prévia sem erro |
@@ -18,7 +18,7 @@ A KDP leva um tempo para revisar o livro antes de publicá-lo; conferir no paine
 1. Abrir a página do livro na loja e conferir título, subtítulo, capa, descrição, preço e categorias, comparando com [publicacao-kdp.md](publicacao-kdp.md).
 2. Baixar a amostra pelo aplicativo Kindle e olhar a capa em tela pequena.
 3. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`.
-4. Fechar a versão `v1.4.0` no último PR da milestone (skill `github-mesclar-pr`), o que dispara a tag e o release com o EPUB e o PDF.
+4. Fechar a versão `v1.5.0` no último PR da milestone (skill `github-mesclar-pr`), o que dispara a tag e o release com o EPUB e o PDF.
 5. Começar a divulgação.
 
 ## Divulgação
