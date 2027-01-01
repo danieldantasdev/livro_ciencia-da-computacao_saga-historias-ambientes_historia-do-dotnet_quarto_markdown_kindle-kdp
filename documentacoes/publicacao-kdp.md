@@ -205,16 +205,19 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
 6. Salvar como rascunho e **não enviar** para revisão: a v1.3.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação é imediata depois da revisão da KDP.
-7. Na tarefa #188, com *A História do C#* já publicada, o livro lido e a prévia sem erro: enviar para revisão. A KDP leva um tempo para revisar; conferir no painel o prazo informado e não marcar data de divulgação antes da publicação.
 
-**Fechar a versão 1.3.0 (rascunho)**
+**Fechar a versão 1.3.0 (rascunho; feito em 19/12/2026)**
 
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
 2. Abrir o PR que fecha a #217 (`Closes #217`; a #28 já foi fechada e a branch nasce de `gh issue develop`). Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão na branch com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`; ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`, o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.3.0 não significa livro à venda.
 
+**Enviar para revisão (v1.5.0, tarefa #188)**
+
+1. Com *A História do C#* já publicada, o livro lido e a prévia sem erro, enviar para revisão. A KDP leva um tempo para revisar; conferir no painel o prazo informado e não marcar data de divulgação antes da publicação.
+
 **Depois da publicação (v1.5.0, tarefa #188)**
 
-1. Conferir a página no ar (título, subtítulo, capa, descrição, preço e categorias, comparando com este documento), baixar a amostra pelo aplicativo Kindle, olhar a capa em tela pequena e anotar o link e o ASIN.
+1. Conferir a página no ar (título, subtítulo, capa, descrição, preço e categorias, comparando com este documento), baixar a amostra pelo aplicativo Kindle, e olhar a capa em tela pequena.
 2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #188, para não precisar de outro depois do merge.
 3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
 4. Seguir o [plano de lançamento](plano-de-lancamento.md): LinkedIn, Medium e GitHub.

@@ -4,7 +4,7 @@ Rascunho da tarefa #28. Os itens dizem o que depende de decisão do Daniel. O qu
 
 ## Envio e publicação
 
-Os passos do envio ao painel, o que cada um depende e o que fazer depois da publicação ficam só no "Roteiro de envio no painel da KDP", em [publicacao-kdp.md](publicacao-kdp.md#roteiro-de-envio-no-painel-da-kdp). Este plano trata da divulgação.
+Os passos do envio ao painel, a condição para enviar e a conferência da página publicada ficam só no "Roteiro de envio no painel da KDP", em [publicacao-kdp.md](publicacao-kdp.md#roteiro-de-envio-no-painel-da-kdp). Este plano trata da divulgação.
 
 ## Divulgação
 
