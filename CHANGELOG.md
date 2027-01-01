@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [1.4.0] · Leitura final - 2026-12-31
+
 ### Adicionado
 
 - Leitura final do livro pelo autor, em 31/12/2026, sobre o PDF e os EPUBs gerados da `main`, sem correções a fazer (tarefa #364).
