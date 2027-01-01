@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Alterado
+
+- Documentos: o roteiro de envio e publicação fica só no `documentacoes/publicacao-kdp.md`, e o plano de lançamento passa a tratar da divulgação; o `CLAUDE.md` manda atualizar o clone do repositório central antes de rodar as regras e as conferências (tarefa #367).
+
 ## [1.4.0] · Leitura final - 2026-12-31
 
 ### Adicionado

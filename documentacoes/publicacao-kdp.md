@@ -194,7 +194,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, em 19/12/2026, 4,7 MB (4.722.491 bytes), e com a contracapa, em 30/12/2026, 5,1 MB; os 3,22 MB depois da conversão são de antes dela. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
-3. Terminar a leitura final do livro (#364; feita em 31/12/2026).
+3. Ler o livro inteiro (leitura final: feita em 31/12/2026, tarefa #364). Texto mudado depois disso pede nova leitura do trecho.
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
 
 **No painel (Kindle eBook)**
@@ -204,7 +204,8 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-28/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
-6. Salvar como rascunho e **não enviar** para revisão: a v1.3.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação, quando vier (tarefa #188), é imediata depois da revisão da KDP.
+6. Salvar como rascunho e **não enviar** para revisão: a v1.3.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação é imediata depois da revisão da KDP.
+7. Na tarefa #188, com *A História do C#* já publicada, o livro lido e a prévia sem erro: enviar para revisão. A KDP leva um tempo para revisar; conferir no painel o prazo informado e não marcar data de divulgação antes da publicação.
 
 **Fechar a versão 1.3.0 (rascunho)**
 
@@ -213,7 +214,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 **Depois da publicação (v1.5.0, tarefa #188)**
 
-1. Conferir a página no ar e anotar o link e o ASIN.
+1. Conferir a página no ar (título, subtítulo, capa, descrição, preço e categorias, comparando com este documento), baixar a amostra pelo aplicativo Kindle, olhar a capa em tela pequena e anotar o link e o ASIN.
 2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #188, para não precisar de outro depois do merge.
 3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
 4. Seguir o [plano de lançamento](plano-de-lancamento.md): LinkedIn, Medium e GitHub.
