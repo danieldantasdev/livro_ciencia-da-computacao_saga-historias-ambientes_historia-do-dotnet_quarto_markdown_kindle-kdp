@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Leitura final do livro pelo autor, em 31/12/2026, sobre o PDF e os EPUBs gerados da `main`, sem correções a fazer (tarefa #364).
 - Capa do livro impresso em A5: a capa aberta em PDF, com a contracapa, a lombada para 410 páginas e a frente, e as peças separadas para conferir (ADR006, tarefa #357).
 - Contracapa: o PDF e o EPUB passam a terminar com ela em página inteira, com uma chamada e dois parágrafos sobre o livro (ADR006, tarefa #357).
 - Página "A coleção deste livro", depois do prefácio, com o número e o nome da coleção, da saga e do volume, os mesmos da capa, e as sagas da coleção (tarefas #351 e #361).
