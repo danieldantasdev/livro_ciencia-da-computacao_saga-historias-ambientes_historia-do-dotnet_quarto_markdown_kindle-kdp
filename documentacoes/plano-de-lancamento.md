@@ -6,7 +6,8 @@ Rascunho da tarefa #28. Cada item diz quem faz e o que depende de decisão do Da
 
 | Passo | Quem | Depende de |
 | --- | --- | --- |
-| Leitura final do livro e do Kindle Previewer | Daniel | #364 (v1.4.0); era a #85 |
+| Leitura final do livro | Daniel | Feita em 31/12/2026 (#364) |
+| Conferência no Kindle Previewer antes do envio | Daniel | #188 (v1.5.0) |
 | Preencher o painel: metadados, descrição, palavras-chave, categorias e preço | Daniel, com os textos de [publicacao-kdp.md](publicacao-kdp.md) | Palavras-chave e categorias já decididas no painel (17/12/2026) |
 | Marcar a declaração de IA (texto, capa e figuras), a inscrição no KDP Select e o DRM | Daniel | Decididos em 16/12/2026 (DRM em 17/12/2026) |
 | Conferir a prévia no painel e enviar para revisão | Daniel | Livro lido e prévia sem erro |
