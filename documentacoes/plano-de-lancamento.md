@@ -1,26 +1,10 @@
 # Plano de lançamento de *A História do .NET*
 
-Rascunho da tarefa #28. Cada item diz quem faz e o que depende de decisão do Daniel. O que depende de recurso da KDP ou da Amazon (promoções, página do autor) está marcado "conferir": não li a página de ajuda desses recursos, e eles mudam.
+Rascunho da tarefa #28. Os itens dizem o que depende de decisão do Daniel. O que depende de recurso da KDP ou da Amazon (promoções, página do autor) está marcado "conferir": não li a página de ajuda desses recursos, e eles mudam.
 
-## Antes de enviar o livro
+## Envio e publicação
 
-| Passo | Quem | Depende de |
-| --- | --- | --- |
-| Leitura final do livro | Daniel | Feita em 31/12/2026 (#364) |
-| Conferência no Kindle Previewer antes do envio | Daniel | #188 (v1.5.0) |
-| Preencher o painel: metadados, descrição, palavras-chave, categorias e preço | Daniel, com os textos de [publicacao-kdp.md](publicacao-kdp.md) | Palavras-chave e categorias já decididas no painel (17/12/2026) |
-| Marcar a declaração de IA (texto, capa e figuras), a inscrição no KDP Select e o DRM | Daniel | Decididos em 16/12/2026 (DRM em 17/12/2026) |
-| Conferir a prévia no painel e enviar para revisão | Daniel | Livro lido e prévia sem erro |
-
-A KDP leva um tempo para revisar o livro antes de publicá-lo; conferir no painel o prazo informado e não marcar data de divulgação antes da publicação.
-
-## No dia da publicação
-
-1. Abrir a página do livro na loja e conferir título, subtítulo, capa, descrição, preço e categorias, comparando com [publicacao-kdp.md](publicacao-kdp.md).
-2. Baixar a amostra pelo aplicativo Kindle e olhar a capa em tela pequena.
-3. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`.
-4. Fechar a versão `v1.5.0` no último PR da milestone (skill `github-mesclar-pr`), o que dispara a tag e o release com o EPUB e o PDF.
-5. Começar a divulgação.
+Os passos do envio ao painel, a condição para enviar e a conferência da página publicada ficam só no "Roteiro de envio no painel da KDP", em [publicacao-kdp.md](publicacao-kdp.md#roteiro-de-envio-no-painel-da-kdp). Este plano trata da divulgação.
 
 ## Divulgação
 
